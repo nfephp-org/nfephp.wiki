@@ -1,1 +1,1 @@
-Welcome to the nfephp wiki!
+[Acesse nossa Wiki](https://github.com/nfephp-org/nfephp/wiki/_pages)
