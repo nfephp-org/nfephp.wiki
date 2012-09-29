@@ -30,7 +30,7 @@ Por exemplo:
 ## A estrutura de diretórios
 Cada uma das pastas identificadas na imagem abaixo tem uma finalidade especifica para o sistema em função da estrutura de comunicação com o SEFAZ e do modelo de gerenciamento adotado. Veja a seguir.
 
-![Estrutura de diretórios](https://github.com/stavarengo/fake-nfephp/raw/gh-pages/images/nfe_diretorios.jpg)
+![Estrutura de diretórios](https://github.com/nfephp-org/nfephp/raw/gh-pages/images/nfe_diretorios.jpg)
 
 ### /entradas
 Todas as NFe, tanto em formato xml ou em txt devem ser colocadas inicialmente nesta pasta pelo ERP do emissor, pois o sistema irá procurar arquivos nesta pasta para processar a comunicação. Os arquivos em txt serão transformados em xml e gravados nesta pasta e os txt originais serão removidos após a transformação bem sucedida.
