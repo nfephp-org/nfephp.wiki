@@ -11,17 +11,17 @@ INFO: Nota fiscal Paulista (serviços) veja [NFePHPaulista](https://github.com/r
 O modelo de gerenciamento engloba :
 
 ### Na API core ToolsNFePHP.class.php
-Conversão das Notas Fiscais geradas pelos ERP's em TXT para o formato final em XML class ConvertNFePHP.class.php.
+Conversão das Notas Fiscais geradas pelos ERP's em TXT para o formato final em XML (class ConvertNFePHP.class.php).
 
 * Verificação da validade do certificado digital Certificado_Digital (modelo A1 apenas).
 * Assinatura dos arquivos XML nota fiscal, cancelamento e inutilização. 
-* Validação contra os schemas XSD da SEFAZ Falhas_de_Validação|Falhas de validação - BUG libxml2 
+* Validação contra os schemas XSD da SEFAZ Falhas_de_Validação (FAQ - BUG libxml2) 
 * Montagem dos Lotes de Envio das NFe via SOAP para a SEFAZ.  
 * Comunicação via SOAP com os webservices da SEFAZ envio da NFe, cancelamento, inutilização, etc.
 * Comunicação no ambiente de produção, homologação e de contingência.
-* Tratamento e retorno dos erros encontrados pelo SEFAZ ou no processo de validação para a correção dos dados ou rotinas da NFe no ERP.
-* Impressão da DANFE em uma ou mais páginas, class DanfeNFePHP.class.php. 
-* Envio da NFe procololada para o destinatário, via e-mail class MailNFePHP.class.php.
+* Tratamento e retorno dos erros encontrados pelo SEFAZ ou no processo de validação para a correção dos dados ou rotinas da NFe (no ERP).
+* Impressão da DANFE em uma ou mais páginas (class DanfeNFePHP.class.php). 
+* Envio da NFe procololada para o destinatário, via e-mail (class MailNFePHP.class.php).
 * Manutenção dos arquivos XML.
 
 ### Utilização
