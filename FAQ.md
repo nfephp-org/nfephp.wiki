@@ -1,6 +1,7 @@
 1. **Qual a diferença entre a NFePHP hospedada em <http://www.assembla.com/spaces/nfephp/> e a NFePHP hospedada aqui no GitHub?**
 
-    Nenhuma. Os dois são o mesmo projeto idealizado pela mesma pessoa: [Roberto Machado](https://github.com/robmachado). Porem, uma vez que resolvemos usar o Git como controlador de versão, decidimos migrar o projeto para o GitHub. Sendo assim o NFePHP hospedado no Assembla foi descontinuado no início de abril de 2012 e atualmente, somente a versão hospedada aqui no GitHub está sendo usada.
+    Nenhuma. Os dois são o mesmo projeto idealizado pela mesma pessoa: [Roberto L. Machado](https://github.com/robmachado). Porem, uma vez que resolvemos usar o Git como controlador de versão, decidimos migrar o projeto para o GitHub. Sendo assim o NFePHP hospedado no Assembla foi descontinuado no fim de setembro de 2012 e atualmente, somente a versão hospedada aqui no GitHub está sendo usada.
+A verão sendo fornecida pelo GitHub (master) é a nova versão que possui **incompatibilidades** com a versão anterior de produção disponibilizada no Assembla, portanto faça testes e correções antes de migrar para essa versão.
 
 2. **Como validar o XML?**
 
