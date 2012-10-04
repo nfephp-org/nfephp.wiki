@@ -7,6 +7,7 @@ Este programa é um software livre (GPLv3 ou **LGPLv3**) e é distribuído na es
 Como é apenas uma API este programa depende de um ERP para poder funcionar adequadamente e somente deve ser usado por PROGRAMADORES com alguma experiência em PHP e ambientes WEB.
 
 ATENÇÃO : Antes de começar estude o [manual da SEFAZ] (http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=qmxgJXfbUhs=)
+
 INFO: Nota fiscal Paulista (serviços) veja [NFePHPaulista](https://github.com/reinaldons/NFePHPaulista)
 O modelo de gerenciamento engloba :
 
