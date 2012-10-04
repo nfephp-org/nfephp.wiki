@@ -1,9 +1,8 @@
 [Acesse nossa Wiki](https://github.com/nfephp-org/nfephp/wiki/_pages)
 
-NFePHP é uma API para ser usada em sistema servidor para o gerenciamento das comunicações entre o emitente de NFe e os serviços dos SEFAZ estaduais. Inteiramente construido em PHP para rodar sob qualquer sistema operacional.
+NFePHP é uma API para ser usada em sistema servidor para o gerenciamento das comunicações entre o emitente de NFe e os serviços dos SEFAZ estaduais. Inteiramente construido em PHP para rodar sob qualquer sistema operacional. (NFe - Nota fiscal Eletrônica, para empresas com IE e pode ter também IM)
 
 ##Subprojetos
-* NFe - Nota fiscal Eletrônica (para empresas com IE e pode ter também IM)
 * NFSe - Nota fiscal de Serviços (prefeituras, sem IE, apenas IM)
 * CTe - Conhecimento de Transportes Eletrônicos (transportadoras)
 * MDFe - Manifesto de Documentos Fiscais (transportadoras e outros)
