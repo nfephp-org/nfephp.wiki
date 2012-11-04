@@ -7,8 +7,8 @@ Estes arquivos em xml devem ser gravados por dois motivos básicos:
 
 Devido as necessidades destes processos devem ser estabelecidas algumas convensões, para o local de arquivamento e definição de nomes dos arquivos xml, como forma de facilitar a localização dos mesmos e sua identificação.
 
-## Convensões para Arquivamento
-Esta convensão tem por finalidade facilitar a busca das informações nos arquivos e prover uma estrutura de diretórios que permitam um backup seletivo.
+## Convenções para Arquivamento
+Esta convenção tem por finalidade facilitar a busca das informações nos arquivos e prover uma estrutura de diretórios que permitam um backup seletivo.
 
 ##Ambientes da NFe
 A SEFAZ instituiu dois ambientes distintos:
