@@ -15,7 +15,7 @@ O PHP como regra ainda é pobre quando se trata de manipulação de caracteres U
 
 Um exemplo clássico disso em ação é quando os usuários têm que criar um arquivo config.php novo e eles acidentalmente deixam um espaço antes do início PHP tag (<? Php). Isso faz com que um erro como o seguinte:
 
-\[> [php Debug] PHP Notice: in file /includes/functions.php on line 3729: Cannot modify header information - headers already sent by (output started at /config.php:1)
+\[> [php Debug] PHP Notice: in file /includes/functions.php on line 3729: Cannot modify header information - headers already sent by (output started at /config.php:1)\]
 
 ## Como isso se relaciona ao BOM? 
 Como o interpretador do PHP não entende como lidar com o caractere BOM no arquivo, ele o trata como um caractere normal e é analisado no arquivo como um caractere antes da tag PHP inicial, causando um erro. Seria a mesma coisa como se você tivesse digitado algum texto na frente da tag PHP inicial ou deixado um espaço ou linha em branco.
