@@ -1,6 +1,6 @@
 ## Formato dos Arquivos
 
-Todos os arquivos PHP devem estar no formato "UNIX LIKE" isto é, a quebra de linha deve ter apenas o carácter "Line Feed" [LF] (como no Unix) e não o "Carriage Return" [CR] (como no Apple) ou [LF] e [CR] como no windows.   
+Todos os arquivos PHP devem estar no formato "UNIX LIKE" isto é, a quebra de linha deve ter apenas o carácter "Line Feed" \[LF\] (como no Unix) e não o "Carriage Return" \[CR\] (como no Apple) ou [LF] e [CR] como no windows.   
 
 Além disso todos os arquivos PHP precisam ser salvos com a codificação do arquivo "UTF-8 without BOM". A parte "sem BOM" é importante. Abaixo explico o que o "BOM" é, como causa problemas, e como evitar estes problemas.
 
