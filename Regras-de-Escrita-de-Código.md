@@ -20,24 +20,18 @@ Um exemplo clássico disso em ação é quando os usuários têm que criar um ar
 ## Como isso se relaciona ao BOM? 
 Como o interpretador do PHP não entende como lidar com o caractere BOM no arquivo, ele o trata como um caractere normal e é analisado no arquivo como um caractere antes da tag PHP inicial, causando um erro. Seria a mesma coisa como se você tivesse digitado algum texto na frente da tag PHP inicial ou deixado um espaço ou linha em branco.
 
-Isso pode resultar em erros semelhante ao postado acima, ou dependendo dos arquivos editados, pode causar também outros problemas, como não funcionando.
-
-Veja um exemplo de um possível erro, justamente pelo arquivo não estar salvo com o formato "UTF-8 without BOM".
+Isso pode resultar em erros semelhante ao postado acima, ou dependendo dos arquivos editados, pode causar também outros problemas, como o não funcionamento.
 
 ## Como faço para salvar um arquivo corretamente?
-
 Isso difere de editor para editor. Como regra, você deve sempre usar um bom editor de texto simples para editar seus arquivos. Isso não inclui bloco de notas ou wordpad! A Microsoft concebeu estes para inserir automaticamente o BOM quando os arquivos são gravados no formato UTF-8 e, como tal, **não deve ser usado**!
 
 Um editor que é muitas vezes recomendado para edição de arquivos é o Notepad + +. Este é um editor gratuito que é distribuído sob a licença GPL.
-
 Para editar e salvar um arquivo corretamente usando o Notepad + + você precisa clicar em "Formatar", no menu superior e selecione "Encode em UTF-8 sem BOM"
-
 Uma vez que esta opção é definida você pode editar e salvar seu arquivo normalmente.
 
 Se você estiver usando um editor diferente, é provável que o método para escolher a codificação do arquivo seja diferente. É muito provável que você irá precisar usar o "salvar como" opção ao salvar o arquivo. Na maioria dos casos, isso vai lhe dar uma caixa de pop-up que tem um menu drop-down para definir a codificação do arquivo ao salvar. Se este menu drop-down não tem uma opção "UTF-8 sem BOM", então você terá que consultar a documentação editores para obter instruções sobre como salvar arquivos na codificação UTF-8 without BOM.
 
 ## E se eu salvo com a codificação errada?
-
 Eu ouvi dizer que você pode usar as opções em alguns editores para converter a codificação para UTF-8 sem BOM se o arquivo foi salvo com a codificação errada. Se o seu editor não oferece essa opção, você terá que substituir o arquivo com uma nova cópia a partir do download e reaplique as edições a esse arquivo que você tinha feito. Depois de reaplicar as edições não se esqueça de salvar o arquivo na codificação do arquivo correto, que é "UTF-8 without BOM".
 
 fonte : http://www.suportephpbb.com.br/forum/kb.php?a=104
