@@ -11,9 +11,9 @@ O que isto significa é que quando um arquivo é salvo com um BOM, há um caract
 
 ## Por que isso é um problema?
 
-O PHP como regra ainda é pobre quando se trata de manipulação de caracteres UTF-8 e codificação. Por esta razão o motor PHP não vai saber como lidar com o caractere BOM no início de um arquivo php e assim tratá-lo como uma peça normal do texto. É importante não haver nada fora das tags PHP (<? Php e >).
+O PHP como regra ainda é pobre quando se trata de manipulação de caracteres UTF-8 e codificação. Por esta razão o motor PHP não vai saber como lidar com o caractere BOM no início de um arquivo php e assim tratá-lo como uma peça normal do texto. É importante não haver nada fora das tags PHP (`<?php` e `?>`).
 
-Um exemplo clássico disso em ação é quando os usuários têm que criar um arquivo config.php novo e eles acidentalmente deixam um espaço antes do início PHP tag (<? Php). Isso faz com que um erro como o seguinte:
+Um exemplo clássico disso em ação é quando os usuários têm que criar um arquivo config.php novo e eles acidentalmente deixam um espaço antes do início PHP tag (`<?php`). Isso faz com que um erro como o seguinte:
 
 \[[php Debug] PHP Notice: in file /includes/functions.php on line 3729: Cannot modify header information - headers already sent by (output started at /config.php:1)\]
 
