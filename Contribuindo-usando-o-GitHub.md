@@ -83,9 +83,36 @@ Para copiar o repositório remoto (no GitHub) para o seu repositório local (a p
 ``` sh
 git pull origin master
 ```
-Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para usa pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. 
+Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para usa pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. Agora temos condições de contribuir com alterações e correções no código.
 
 _Nota: Não use esse diretório como base para seus testes faça uma cópia de trabalho e quando estiver satisfeito com as mudanças copie-as para esse diretório, para evitar sujeira e erros._
+
+## Contribuindo com código
+
+Faça as correções, alterações e mudanças que desejar e as coloque nessa pasta (nosso repositório local). Usuários do windows devem atentar para alguns cuidados :
+    * Não usar <TAB> no código (substitua por 4 espaços)
+    * Usar a quebra de linha no padrão Unix (apenas um LF)
+    * Os arquivos devem estar com charset UTF-8 SEM BOM
+Se não estiver assim qualquer submissão será recusada !!!!     
+
+Para fazer uma submissão use os seguintes comando no git (após as correções terem sido feitas é claro)
+``` sh
+git add .
+```
+Esse comando carrega todas as alterações feitas. No lugar do ponto você pode indicar um arquivo em especifico.  
+
+``` sh
+git commit -m "[UPD] seu comentário, seja o mais claro possível sobre o que mudou."
+```
+Esse comando "commita" essas alterações e anexa o seu comentário. 
+
+``` sh
+git push origin master
+```
+Esse comando envia a alteração para o seu repositório no GitHub
+
+
+
 
 
 
