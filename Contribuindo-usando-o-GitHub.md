@@ -6,9 +6,10 @@ Para poder começar a colaborar usando o Git, alguns cadastros, instalações e 
 
 ## Cadastre-se no GitHub
 
-1 - Para criar uma conta no GitHub, acess http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositorios estarão abertos a qualquer interessado.
+1 - Para criar uma conta no GitHub, acess http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. 
+_Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositorios estarão abertos a qualquer interessado._
 
-2 - Uma vez criada sua conta, e estando logado vá para o repositorio do nfephp-org/nfephp e clique no botão "Fork", isso irá criar um "Fork" do projeto original para o repositório em seu nome.
+2 - Uma vez criada sua conta, e estando logado, vá para o repositorio do nfephp-org/nfephp e clique no botão "Fork", isso irá criar um "Fork" (cópia) do projeto original para o seu repositório no GitHub (em seu nome).
 
 3 - Agora é a vez das instalações na sua maquina local. Você necessita do "Git" instalado localmente.
  - Linux (Debian e Ubuntu)
