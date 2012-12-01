@@ -115,6 +115,25 @@ git push origin master
 ```
 Esse comando envia a alteração para o seu repositório no GitHub
 
+Solicitando um "PULL REQUEST"
+
+Agora que as alterações já foram enviadas para o seu repositório no GitHub é necessário solicitar que sejam inclusas no repositório do mantendor, para isso enviamos um "pull request" ao mantenedor.
+
+Para isso vá a sua página no GitHub e clique em "Pull Request", será aberta uma página para que você descreva algum comentário para o mantenedor, preencha os campos e clique em "send Pull Request".
+
+Ponto sua contribuição foi feita, agora depende no mantenedor aceita-la ou não
+
+Mantendo seu repositório sincronizado com o o do mantenedor
+
+``` sh
+git checkout -b upstream/master
+git remote add upstream git://github.com/nfephp-org/nfephp.git
+git pull upstream master
+git checkout master
+git merge upstream/master
+```
+
+
 
 
 
@@ -124,5 +143,4 @@ Esse comando envia a alteração para o seu repositório no GitHub
  
 
  
-
 
