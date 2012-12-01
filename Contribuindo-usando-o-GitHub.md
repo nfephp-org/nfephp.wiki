@@ -14,3 +14,9 @@ _Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSo
 ## Instale o Git em sua maquina local
 
 Se você é um usuário do Linux (Debian ou Ubuntu), abra um terminal e digite :
+
+``` sh
+sudo apt-get install git-core
+
+``` sh
+
