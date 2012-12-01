@@ -22,5 +22,9 @@ sudo apt-get install git-core
 
 Se você é um usuário do Windows, ai dá um pouco mais de trabalho :
 
+Vá ao site oficial do git em http://git-scm.com e baixe o “installer” para windows.
+Inicie a instalação e como de costume vá indicando "Next" até a seção "Select Components" 
+IMPORTANTE: selecione **"Git Bash Here"**, continue e na proxima tela selecione** "Use Git Bash Only"** na janela seguinte selecione **"Checkout as-is, commit Unix-style line endings"**  
+
 
 
