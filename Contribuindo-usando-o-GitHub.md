@@ -34,7 +34,9 @@ Agora devemos criar uma pasta na máquina local onde será clonado o repositóri
 
 Crie uma pasta no local desejado, se usar o windows clique com o botão direito do mouse sobre o diretório criado e selecione **"Git Bash Here"**, isso vai abrir uma janela de terminal onde iremos fazer as configurações e onde os comandos serão inseridos (lembre-se vamos usar o Git com linha de comando). 
 
-Configurações
+# Configurações
+***
+
 
 Na janela do terminal digite :
 
@@ -57,6 +59,28 @@ Esse comando cria uma chave digital para o acesso seguro ao GitHub (por SSH) e s
 ``` sh
 git remote add origin git@github.com:"<seu nome no GitHub>/nfephp.git"
 ```
-Esse comando ira registar qual é o endereço deo repositório no GitHub. Quando você "forkou" o repositório do mantenedor no GitHub, foi criado um repositório em seu nome, você pode pega-lo diretamente na sua página no GitHub.
+Esse comando ira registrar qual é o endereço deo repositório no GitHub. Quando você "forkou" o repositório do mantenedor no GitHub, foi criado um repositório em seu nome, você pode pega-lo diretamente na sua página no GitHub. Quando você for fazer um "commit" de uma alteração, essa alteração será enviada para esse endereço. Como nos outros comandos anteriores não será necessário repeti-lo.
+
+## Autenticação no GitHub
+
+Agora você tem que se autenticar no GitHub para isso é necessário que você registre a sua chave digital que será usada na comunicação segura entre sua máquina e o serviço no GitHub.
+Para isso temos que acessar a página do GitHub e clicar em "Account Settings", no icone com as ferramentas no lado direto da página (perto do seu login).
+Nessa página com seus dados cadastrais selecione "SSH Keys" e em seguidas em "Add SSH Key", coloque um titulo para sua chave e cole a chave no campo "key".
+
+Para colar a chave você deve tomar alguns cuidados, em windows você pode usar o NOTEPAD para abrir a chave e ai copia-la.
+``` sh
+notepad ~/.ssh/id_rsa.pub 
+```
+Em Linux tem muitas opções mas pode usar 
+``` sh
+gedit ~/.ssh/id_rsa.pub
+```
+Copie e cole sem mudar ABSOLUTAMENTE nada e clique em "Add Key", será solicitada a digitação da sua senha, digite e envie, pronto sua chave digital já foi enviada e registrada em seu cadastro e agora podemos continuar.
+
+## Clonar o repositório "forkado" para a pasta local
+
+ 
+
+ 
 
 
