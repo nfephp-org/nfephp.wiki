@@ -11,12 +11,16 @@ _Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSo
 
 2 - Uma vez criada sua conta, e estando logado, vá para o repositorio do nfephp-org/nfephp e clique no botão "Fork", isso irá criar um "Fork" (cópia) do projeto original para o seu repositório no GitHub (em seu nome).
 
-## Instale o Git em sua maquina local
+## Instalando o Git em sua maquina local
 
 Se você é um usuário do Linux (Debian ou Ubuntu), abra um terminal e digite :
 
 ``` sh
 sudo apt-get install git-core
 
-``` sh
+```
+
+Se você é um usuário do Windows, ai dá um pouco mais de trabalho :
+
+
 
