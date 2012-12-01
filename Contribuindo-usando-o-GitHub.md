@@ -28,15 +28,14 @@ Inicie a instalação e como de costume vá indicando "Next" até a seção "Sel
 IMPORTANTE: selecione **"Git Bash Here"**, continue e na proxima tela selecione **"Use Git Bash Only"** na janela seguinte selecione **"Checkout as-is, commit Unix-style line endings"**, termine a intalação.
 _Parabéns ! você agora tem o Git instalado em usa máquina._   
 
-## Clonando o repositório para sua máquina local
+## Configurando e Clonando o repositório para sua máquina local
 
 Agora devemos criar uma pasta na máquina local onde será clonado o repositório do GitHub (aquele que você já "forkou") e configurar o Git.
 
 Crie uma pasta no local desejado, se usar o windows clique com o botão direito do mouse sobre o diretório criado e selecione **"Git Bash Here"**, isso vai abrir uma janela de terminal onde iremos fazer as configurações e onde os comandos serão inseridos (lembre-se vamos usar o Git com linha de comando). 
 
-# Configurações
+## Configurações
 ***
-
 
 Na janela do terminal digite :
 
@@ -77,7 +76,19 @@ gedit ~/.ssh/id_rsa.pub
 ```
 Copie e cole sem mudar ABSOLUTAMENTE nada e clique em "Add Key", será solicitada a digitação da sua senha, digite e envie, pronto sua chave digital já foi enviada e registrada em seu cadastro e agora podemos continuar.
 
-## Clonar o repositório "forkado" para a pasta local
+## Clonando o repositório "forkado" para a pasta local
+
+Para copiar o repositório remoto (no GitHub) para o seu repositório local (a pasta criada) use o comando abaixo
+
+``` sh
+git pull origin master
+```
+Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para usa pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. 
+
+_Nota: Não use esse diretório como base para seus testes faça uma cópia de trabalho e quando estiver satisfeito com as mudanças copie-as para esse diretório, para evitar sujeira e erros._
+
+
+
 
  
 
