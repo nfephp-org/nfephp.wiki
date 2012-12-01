@@ -90,10 +90,11 @@ _Nota: Não use esse diretório como base para seus testes faça uma cópia de t
 ## Contribuindo com código
 
 Faça as correções, alterações e mudanças que desejar e as coloque nessa pasta (nosso repositório local). Usuários do windows devem atentar para alguns cuidados :
-    * Não usar TABULAÇÃO no código (substitua por 4 espaços)
-    * Usar a quebra de linha no padrão Unix (apenas um LF)
-    * Os arquivos devem estar com charset UTF-8 SEM BOM
-Se não estiver assim qualquer submissão será recusada !!!!     
++Não usar TABULAÇÃO no código (substitua por 4 espaços)
++Usar a quebra de linha no padrão Unix (apenas um LF)
++Os arquivos devem estar com charset UTF-8 SEM BOM
+
+### Se não estiver assim qualquer submissão será recusada !!!!     
 
 Para fazer uma submissão use os seguintes comando no git (após as correções terem sido feitas é claro)
 ``` sh
