@@ -55,7 +55,7 @@ ssh-keygen -t rsa -C "seu email"
 Esse comando cria uma chave digital para o acesso seguro ao GitHub (por SSH) e será mais útil para os usuários do windows, os usuários do Linux e que usam o SSH já tem sua chave criada no diretório cd ~/.ssh. Somente é necessário usar esse comando uma única vez, para criar a chave.
 
 ``` sh
-git remote add origin git@github.com:<seu nome no GitHub>/nfephp.git
+git remote add origin git@github.com:"<seu nome no GitHub>/nfephp.git"
 ```
 Esse comando ira registar qual é o endereço deo repositório no GitHub. Quando você "forkou" o repositório do mantenedor no GitHub, foi criado um repositório em seu nome, você pode pega-lo diretamente na sua página no GitHub.
 
