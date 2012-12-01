@@ -47,9 +47,16 @@ Esse comando irá criar toda a estrutura de dados do Git para a gestão de vers�
 git config -- global user.name "seu nome"
 git config -- global user.email "seu email"
 ```
-Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub.  
+Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub, essas informações ficarão registradas no arquivo config do Git, e por isso são necessárias apenas uma vez.  
 
+``` sh
+ssh-keygen -t rsa -C "seu email"
+```
+Esse comando cria uma chave digital para o acesso seguro ao GitHub (por SSH) e será mais útil para os usuários do windows, os usuários do Linux e que usam o SSH já tem sua chave criada no diretório cd ~/.ssh. Somente é necessário usar esse comando uma única vez, para criar a chave.
 
-
+``` sh
+git remote add origin git@github.com:<seu nome no GitHub>/nfephp.git
+```
+Esse comando ira registar qual é o endereço deo repositório no GitHub. Quando você "forkou" o repositório do mantenedor no GitHub, foi criado um repositório em seu nome, você pode pega-lo diretamente na sua página no GitHub.
 
 
