@@ -30,7 +30,26 @@ _Parabéns ! você agora tem o Git instalado em usa máquina._
 
 ## Clonando o repositório para sua máquina local
 
-Agora devemos criar uma pasta na máquina local onde será clonado o repositório do GitHub (aquele que você já "forkou").
+Agora devemos criar uma pasta na máquina local onde será clonado o repositório do GitHub (aquele que você já "forkou") e configurar o Git.
+
+Crie uma pasta no local desejado, se usar o windows clique com o botão direito do mouse sobre o diretório criado e selecione **"Git Bash Here"**, isso vai abrir uma janela de terminal onde iremos fazer as configurações e onde os comandos serão inseridos (lembre-se vamos usar o Git com linha de comando). 
+
+Configurações
+
+Na janela do terminal digite :
+
+``` sh
+git init
+```
+Esse comando irá criar toda a estrutura de dados do Git para a gestão de versões em um diretório oculto ".git"
+
+``` sh
+git config -- global user.name "seu nome"
+git config -- global user.email "seu email"
+```
+Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub.  
+
+
 
 
 
