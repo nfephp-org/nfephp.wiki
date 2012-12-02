@@ -147,12 +147,28 @@ Ponto sua contribuição foi feita, agora depende no mantenedor aceita-la ou nã
 
 ``` sh
 git checkout -b upstream/master
+```
+Este comando cria um novo branch, onde será colocado o pacote original do mantenedor
+
+``` sh
 git remote add upstream git://github.com/nfephp-org/nfephp.git
+```
+Este comando indica (configura o repositório do mantenedor)
+
+``` sh
 git pull upstream master
+```
+Este comando baixa os arquivos do repositório do mantenedor. Este comando deverá ser repetido, digamos diariamente para manter seu repositório local sincronizado.  
+
+``` sh
 git checkout master
+```
+Este comando retorno para o branch master
+
+``` sh
 git merge upstream/master
 ```
-
+Este comando "funde" o repositório do mantenedor com o seu repositório master local
 
 
 
