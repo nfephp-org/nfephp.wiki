@@ -5,8 +5,11 @@ O Git é uma ferramenta com enorme quantidade de recursos, e funciona muito bem 
 Para poder começar a colaborar usando o Git, alguns cadastros, instalações e justes devem ser feitos para preparar o ambiente para o sistema de versões  e alguns conceitos deverão ser entendidos, mas isso pode ser feito aos poucos.  
 
 Referências
+
 http://gitref.org
+
 http://git-scm.com
+
 https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf  
 
 ## Cadastre-se no GitHub
