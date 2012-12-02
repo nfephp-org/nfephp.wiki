@@ -2,7 +2,12 @@ Para contribuir com código, a forma mais adequada é usar o **GitHub** e o **gi
 
 O Git é uma ferramenta com enorme quantidade de recursos, e funciona muito bem em **linha de comando** e é dessa forma que devemos utiliza-la, tanto no Linux como no Windows. Não vou dizer que é "simples" mas também não é nenhum "bicho de sete cabeças". 
 
-Para poder começar a colaborar usando o Git, alguns cadastros, instalações e justes devem ser feitos para preparar o ambiente para o sistema de versões  e alguns conceitos deverão ser entendidos, mas isso pode ser feito aos poucos.    
+Para poder começar a colaborar usando o Git, alguns cadastros, instalações e justes devem ser feitos para preparar o ambiente para o sistema de versões  e alguns conceitos deverão ser entendidos, mas isso pode ser feito aos poucos.  
+
+Referências
+http://gitref.org
+http://git-scm.com
+https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf  
 
 ## Cadastre-se no GitHub
 
@@ -143,4 +148,3 @@ git merge upstream/master
  
 
  
-
