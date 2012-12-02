@@ -14,10 +14,10 @@ https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf
 
 ## Cadastre-se no GitHub
 
-1 - Para criar uma conta no GitHub, acess http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. 
-_Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositorios estarão abertos a qualquer interessado._
+Para criar uma conta no GitHub, acess http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. 
+_Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositórios estarão abertos a qualquer interessado._
 
-2 - Uma vez criada sua conta, e estando logado, vá para o repositorio do nfephp-org/nfephp e clique no botão "Fork", isso irá criar um "Fork" (cópia) do projeto original para o seu repositório no GitHub (em seu nome).
+Uma vez criada sua conta, e estando logado, vá para o repositorio do nfephp-org/nfephp e clique no botão "Fork", isso irá criar um "Fork" (cópia) do projeto original para o seu repositório no GitHub (em seu nome).
 
 ## Instalando o Git em sua maquina local
 
@@ -57,6 +57,11 @@ git config -- global user.name "seu nome"
 git config -- global user.email "seu email"
 ```
 Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub, essas informações ficarão registradas no arquivo config do Git, e por isso são necessárias apenas uma vez.  
+
+``` sh 
+git config --global diff.renamelimit "0"
+```
+Este comando previne problemas de falta de memória, vamos lembrar que quem usa o Git é desenvolvedor e em geral tem máquinas adequadas (com memória e espaço de disco suficientes).
 
 ``` sh
 ssh-keygen -t rsa -C "seu email"
