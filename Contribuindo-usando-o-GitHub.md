@@ -124,6 +124,12 @@ git commit -m "[UPD] seu comentário, seja o mais claro possível sobre o que mu
 ```
 Esse comando "commita" essas alterações e anexa o seu comentário. 
 
+SOCORRO ! Cometi um erro !!!
+``` sh
+git reset --hard HEAD~1
+```
+Se você tiver cometido um erro e queira remover seu "commit" e as alterações efetuadas mas ainda não enviadas para o GitHub, pode usar o comando acima. 
+
 ``` sh
 git push origin master
 ```
