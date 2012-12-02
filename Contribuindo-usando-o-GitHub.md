@@ -1,4 +1,4 @@
-Para contribuir com código a forma mais adequada é usar o GitHub e o git ao invés de enviar as correções via email ou para a lista de discussões.
+Para contribuir com código, a forma mais adequada é usar o **GitHub** e o **git** ao invés de enviar as correções via email ou para a lista de discussões.
 
 O Git é uma ferramenta com enorme quantidade de recursos, e funciona muito bem em **linha de comando** e é dessa forma que devemos utiliza-la, tanto no Linux como no Windows. Não vou dizer que é "simples" mas também não é nenhum "bicho de sete cabeças". 
 
