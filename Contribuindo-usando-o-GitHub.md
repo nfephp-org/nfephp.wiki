@@ -98,7 +98,7 @@ Para copiar o repositório remoto (no GitHub) para o seu repositório local (a p
 ``` sh
 git pull origin master
 ```
-Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para usa pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. Agora temos condições de contribuir com alterações e correções no código.
+Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para sua pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. Agora temos condições de contribuir com alterações e correções no código.
 
 _Nota: Não use esse diretório como base para seus testes faça uma cópia de trabalho e quando estiver satisfeito com as mudanças copie-as para esse diretório, para evitar sujeira e erros._
 
