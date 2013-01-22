@@ -34,7 +34,7 @@ Vá ao site oficial do git em http://git-scm.com e baixe o “installer” para 
 Inicie a instalação e como de costume vá indicando "Next" até a seção "Select Components" 
 
 IMPORTANTE: selecione **"Git Bash Here"**, continue e na proxima tela selecione **"Use Git Bash Only"** na janela seguinte selecione **"Checkout as-is, commit Unix-style line endings"**, termine a intalação.
-_Parabéns ! você agora tem o Git instalado em usa máquina._   
+_Parabéns ! você agora tem o Git instalado em sua máquina._   
 
 ## Configurando e Clonando o repositório para sua máquina local
 
