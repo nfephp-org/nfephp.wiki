@@ -155,29 +155,22 @@ Este comando cria um novo branch, onde será colocado o pacote original do mante
 ``` sh
 git remote add upstream git://github.com/nfephp-org/nfephp.git
 ```
-Este comando indica (configura o repositório do mantenedor)
+Este comando indica qual é a fonte de dados do repositório do mantenedor
 
 ``` sh
 git pull upstream master
 ```
-Este comando baixa os arquivos do repositório do mantenedor. Este comando deverá ser repetido, digamos diariamente para manter seu repositório local sincronizado.  
+Este comando baixa os arquivos do repositório do mantenedor. **ATENÇÃO** Este comando, e os indicados abaixo, deverão ser repetidos, digamos, diariamente, ou minimamente antes de fazer qualquer alteração em seu repositório, para manter seu repositório local sincronizado com o do mantenedor.  
 
 ``` sh
 git checkout master
 ```
-Este comando retorno para o branch master
+Este comando retorna o git para o branch "master"
 
 ``` sh
 git merge upstream/master
 ```
 Este comando "funde" o repositório do mantenedor com o seu repositório master local
 
-
-
-
-
-
-
- 
 
  
