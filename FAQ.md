@@ -5,7 +5,7 @@ A versão sendo fornecida pelo GitHub (master) é a nova versão que possui **in
 
 ----------------
 
-+ **Como validar o XML?**
+2. **Como validar o XML?**
 
     Acesse o site da SEFAZ do RS por enquanto para fazer a validação das NFe recebidas:
 [http://www.sefaz.rs.gov.br/NFE/NFE-VAL.aspx](http://www.sefaz.rs.gov.br/NFE/NFE-VAL.aspx).
