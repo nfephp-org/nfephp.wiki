@@ -172,5 +172,8 @@ git merge upstream/master
 ```
 Este comando "funde" o repositório do mantenedor com o seu repositório master local
 
+~~~~~
+$teste = date('Y-m-d');
+~~~~~
 
  
