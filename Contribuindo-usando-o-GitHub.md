@@ -14,7 +14,7 @@ https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf
 
 ## Cadastre-se no GitHub
 
-Para criar uma conta no GitHub, acess http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. 
+Para criar uma conta no GitHub, acesse http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. 
 _Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositórios estarão abertos a qualquer interessado._
 
 ## Crie um FORK do projeto
