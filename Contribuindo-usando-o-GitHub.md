@@ -145,7 +145,7 @@ Para isso vá a sua página no GitHub e clique em "Pull Request", será aberta u
 
 Ponto sua contribuição foi feita, agora depende no mantenedor aceita-la ou não
 
-## Mantendo seu repositório sincronizado com o o do mantenedor
+## Mantendo seu repositório sincronizado com o do mantenedor
 
 ``` sh
 git checkout -b upstream/master
