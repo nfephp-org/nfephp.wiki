@@ -7,6 +7,7 @@ de:
 [!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}
 
 para:
+
 [!-ÿ]{1}[ -ÿ]*[!-ÿ]{1}|[!-ÿ]{1}
 
 Ou seja simplesmente trocar o {0,} por *
@@ -16,9 +17,11 @@ Ambas expressões regulares significam a mesma coisa, porém a original deveria 
 Outro problema com a validação foi notado por Álvaro Nunes Melo. Acontece com a palavra 'ISENTO' no campo IE do destinatário ou do emitente ("TIeDest" e "TIe").
 Mudar a expressão regular no arquivo tiposBasico_v1.03.xsd permite a validação do XML, quando a IE é "vazia" ou "ISENTO"
 de:
-
+``
 <xs:pattern value="[0-9]{0,14}|ISENTO"/>
-
+``
 para:
+``
 <xs:pattern value="ISENTO|[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-
 9]?"/>
+``
