@@ -59,8 +59,8 @@
     chown -R www-data.www-data /var/www/minhaApp/nfephp
     ```
 
-11. Baixar a última versão do NFePHP. Veja <https://github.com/nfephp-org/nfephp/downloads>. 
-    Neste passo, você vai baixar um arquivo compactado. Extraia todos os arquivos para a pasta `nfephp` que você criou no passo anterior.
+11. Baixar a última versão do NFePHP, usando o Git. 
+    Coloque todos os arquivos e diretórios na a pasta `nfephp` que você criou no passo anterior.
 
 12. Crie um diretório para conter as notas fiscais.
 
