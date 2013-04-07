@@ -35,3 +35,7 @@ Se você estiver usando um editor diferente, é provável que o método para esc
 Eu ouvi dizer que você pode usar as opções em alguns editores para converter a codificação para UTF-8 sem BOM se o arquivo foi salvo com a codificação errada. Se o seu editor não oferece essa opção, você terá que substituir o arquivo com uma nova cópia a partir do download e reaplique as edições a esse arquivo que você tinha feito. Depois de reaplicar as edições não se esqueça de salvar o arquivo na codificação do arquivo correto, que é "UTF-8 without BOM".
 
 fonte : http://www.suportephpbb.com.br/forum/kb.php?a=104
+
+## FORMATAÇÃO DO CÓDIGO
+Nunca use TABULAÇÕES - converta as tabulações em 4 espaços
+Observe as regra de escrita de código estabelecidas 
