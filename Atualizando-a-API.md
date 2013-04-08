@@ -1,4 +1,4 @@
-A API deve ser mantida atualizada, pois são corrigidos BUGs e inclusas funcionalidades conforme são editadas pela SEFAZ.
+A API deve ser mantida atualizada, pois constantemente são corrigidos BUGs e inclusas ou modificadas as funcionalidades conforme são estabelecidas pela SEFAZ.
 
 ## O que atualizar ?
 
