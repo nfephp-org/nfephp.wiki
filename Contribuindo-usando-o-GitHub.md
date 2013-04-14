@@ -55,8 +55,8 @@ git init
 Esse comando irá criar toda a estrutura de dados do Git para a gestão de versões em um diretório oculto ".git"
 
 ``` sh
-git config -- global user.name "seu nome"
-git config -- global user.email "seu email"
+git config --global user.name "seu nome"
+git config --global user.email "seu email"
 ```
 Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub, essas informações ficarão registradas no arquivo config do Git, e por isso são necessárias apenas uma vez.  
 
