@@ -1,4 +1,4 @@
-### ATENÇÃO: o NFePHP utiliza somente certificados do tipo A1.
+### ATENÇÃO: o NFePHP utiliza somente certificados do tipo A1. E não é possível fazer testes sem um certificado válido para um CNPJ válido. O Certificado é necessário em todas as comunicações com os webservices das SEFAZ.
 
 ## Certificado NF-e
 Quando é adquirido o certificado digital, é fornecido no modelo A1 (arquivo eletrônico) ou A3 (token usb ou smart card).
