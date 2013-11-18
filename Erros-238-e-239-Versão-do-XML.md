@@ -18,7 +18,10 @@ O novo arquivo nfe_ws3.xml tem a seguinte estrutura :
                 <NfeConsultaDest method='nfeConsultaNFDest' version='1.01'>https://www.nfe.fazenda.gov.br/NFeConsultaDest/NFeConsultaDest.asmx</NfeConsultaDest>
                 <NfeDownloadNF method='nfeDownloadNF' version='1.00'>https://www.nfe.fazenda.gov.br/NfeDownloadNF/NfeDownloadNF.asmx</NfeDownloadNF>
             </producao>
-        </UF> 
+        </UF>
+         .
+         .
+         . 
     </NFe>
     <NFe>
         <modelo>65</modelo>
@@ -31,6 +34,9 @@ O novo arquivo nfe_ws3.xml tem a seguinte estrutura :
                   <NfeConsultaQR method='QR-CODE' version='3.10'>http://www.sefaznet.ac.gov.br/nfe/NFe.jsp</NfeConsultaQR>    
                </producao>
            </UF>
+           .
+           .
+           .
        </NFe>
 </WS>
 ```
