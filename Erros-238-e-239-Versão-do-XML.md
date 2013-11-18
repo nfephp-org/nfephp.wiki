@@ -43,5 +43,6 @@ O novo arquivo nfe_ws3.xml tem a seguinte estrutura :
 Onde o numero de versão é indicado em cada um dos serviços cadastrados.
 
 Para resolver esse erro (238 e 239) devem ser corrigidos esses números de versão, referentes ao serviço que está dando esse erro.
+Por exemplo o numero de versão dos QR-CODE não é 3.10 mas sim 100 colocando 100 no campo version esse problema deve ser resolvido.
 
 
