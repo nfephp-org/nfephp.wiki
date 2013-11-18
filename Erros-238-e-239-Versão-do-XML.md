@@ -3,11 +3,17 @@ Quando ocorrem os erros 238 e 239 reportados pela SEFAZ, isso diz respeito ao nu
 O novo arquivo nfe_ws3.xml tem a seguinte estrutura :
 ``
 <?xml version="1.0" encoding="utf-8"?>
+
 <WS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+
 <NFe>
+
   <modelo>55</modelo>
+
   <UF>
+
      <sigla>AN</sigla>
+
      <homologacao>
      <RecepcaoEvento method='nfeRecepcaoEvento' version='1.00'>https://hom.nfe.fazenda.gov.br/RecepcaoEvento/RecepcaoEvento.asmx</RecepcaoEvento>            
      <NfeConsultaDest method='nfeConsultaNFDest' version='1.01'>https://hom.nfe.fazenda.gov.br/NFeConsultaDest/NFeConsultaDest.asmx</NfeConsultaDest>
