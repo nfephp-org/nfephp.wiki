@@ -143,7 +143,7 @@ Agora que as alterações já foram enviadas para o seu repositório no GitHub �
 
 Para isso vá a sua página no GitHub e clique em "Pull Request", será aberta uma página para que você descreva algum comentário para o mantenedor, preencha os campos e clique em "send Pull Request".
 
-Ponto sua contribuição foi feita, agora depende no mantenedor aceita-la ou não
+Pronto sua contribuição foi feita, agora depende no mantenedor aceita-la ou não.
 
 ## Mantendo seu repositório sincronizado com o do mantenedor
 
