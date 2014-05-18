@@ -28,25 +28,20 @@
     ```
 
 6. Verificar se o apache e a rede estão funcionando, acessando a maquina pelo browser.
-7. Instalar o pacote Mail do pear, e todas as suas dependências (este pacote não é mais necessário a não ser que se deseje usar).
 
-    ```
-    pear install --alldeps Mail
-    ```
-
-8. Reiniciar o apache para tornar validos os novos paths para os pacotes pear instalados.
+7. Reiniciar o apache para tornar validos os novos paths para os pacotes pear instalados.
 
     ```
     invoke-rc.d apache2 restart
     ```
 
-9. Acesse a pasta que contem sua aplicação, onde será usado o NFePHP. Neste caso vamos usar `minhaApp` como exemplo.
+8. Acesse a pasta que contêm sua aplicação, onde será usado o NFePHP. Neste caso vamos usar `minhaApp` como exemplo.
 
     ```
     cd /var/www/minhaApp
     ```
 
-10. Crie uma pasta chamada `nfephp` dentro da pasta da sua aplicação.
+9. Crie uma pasta chamada `nfephp` dentro da pasta da sua aplicação.
 
     ```
     mkdir nfephp
@@ -59,10 +54,10 @@
     chown -R www-data.www-data /var/www/minhaApp/nfephp
     ```
 
-11. Baixar a última versão do NFePHP, usando o Git. 
+10. Baixar a última versão do NFePHP, usando o Git. 
     Coloque todos os arquivos e diretórios na a pasta `nfephp` que você criou no passo anterior.
 
-12. Crie um diretório para conter as notas fiscais.
+11. Crie um diretório para conter as notas fiscais.
 
     ```
     mkdir /nfe
@@ -75,6 +70,6 @@
     chown -R www-data.www-data /nfe
     ```
 
-13. Configure o `config.php` manualmente ou acesse pelo browser o `install.php` do NFePHP. Ex: `http://<seu servidor>/minhaApp/nfephp/install.php`.
-14. Ajuste o código da sua aplicação para usar a NFePHP.
-15. Pronto é só usar.
+12. Configure o `config.php` manualmente ou acesse pelo browser o `install.php` do NFePHP. Ex: `http://<seu servidor>/minhaApp/nfephp/install.php`.
+13. Ajuste o código da sua aplicação para usar a NFePHP.
+14. Pronto é só usar.
