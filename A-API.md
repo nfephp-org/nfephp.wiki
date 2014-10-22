@@ -1,6 +1,7 @@
 NFePHP é uma API para ser usada em sistema servidor para o gerenciamento das comunicações entre o emitente de NFe e os serviços dos SEFAZ estaduais. Inteiramente construído em PHP para rodar sob qualquer sistema operacional.
 
-ATENÇÂO : Antes de começar estude o [Manual de Orientação do Contribuinte](http://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=33ol5hhSYZk=) mais recente. A versão mais recente do manual existente até hoje (06/04/2012) é a [versão 5.0 - Março 2012](http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=qmxgJXfbUhs=)
+ATENÇÂO : Antes de começar estude o [Manual de Orientação do Contribuinte](http://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=33ol5hhSYZk=) mais recente. 
+[Nota Técnica 2013.005 - v1.10 Alteração Leiaute da NF-e - Versão Nacional 2014](http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=khEmoN4MEP8=) 
 
 INFO: Nota fiscal Paulista (serviços) veja [NFePHPaulista](https://github.com/reinaldons/NFePHPaulista)
 
