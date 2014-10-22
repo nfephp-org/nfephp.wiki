@@ -27,7 +27,7 @@ Por exemplo, você pode utilizar estes certificados para identificar-se no porta
 
 > Contribuição de Paulo Gabriel
 
-### CADEIA COMPLETA
+### ADICIONANDO A CADEIA COMPLETA MANUALMENTE AO PFX
 A SEFAZ GO está alterando seu webservice para somente aceitar o certificado com a cadeia completa isso implica em algumas alterações.
 
 1 - o método pSendSOAP() deve ser alterada a linha 4498 curl_setopt($oCurl, CURLOPT_SSLCERT, $this->pubKEY); para curl_setopt($oCurl, CURLOPT_SSLCERT, $this->certKEY);
