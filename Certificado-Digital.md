@@ -38,9 +38,9 @@ ACCertisignG6_v2.cer
 ACCertisignMultiplaG5.cer
 
 Para colocar toda a cadeia de certificados no arquivo pfx, podemos fazer:
-
+```bash
 cat ACCertisignMultiplaG5.cer ACCertisignG6_v2.cer ACRaizBrasileira_v2.cer > chain.pem
 
 openssl pkcs12 -export  -chain -out certificado.pfx -in pubKey.pem -inkey priKey.pem -CAfile chain.pem
-
+```
 O sistema irá pedir uma senha para o certificado pfx
