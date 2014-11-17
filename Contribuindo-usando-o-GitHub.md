@@ -57,8 +57,10 @@ Esse comando irá criar toda a estrutura de dados do Git para a gestão de vers�
 ``` sh
 git config --global user.name "seu nome"
 git config --global user.email "seu email"
+git config --global color.ui auto
 ```
-Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub, essas informações ficarão registradas no arquivo config do Git, e por isso são necessárias apenas uma vez.  
+Estes comando irão configurar o seu nome e email para envio das alterações, são sua identificação no GitHub, essas informações ficarão registradas no arquivo config do Git, e por isso são necessárias apenas uma vez.
+O último desses comandos coloriza a saída dos comandos para facilitar a legibilidade.
 
 ``` sh 
 git config --global diff.renamelimit "0"
