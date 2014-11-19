@@ -1,6 +1,5 @@
 
-Requisitos Básicos
-****
+### Requisitos Básicos
 
 * PSR-2
 * SOLID
@@ -8,7 +7,23 @@ Requisitos Básicos
 * autoload
 * composer
 
-O projeto será dividido em várias subclasses como já esta ocorrendo
+## Compartimentação do código
+O projeto será dividido em várias subclasses como já esta ocorrendo.
+* NFe
+* CTe
+* MDFe
+* NFSe
+* CLe
+* Common
+* * Certificate
+* * Components
+* * DateTime
+* * Document
+* * Exception
+* * Mail
+* * Soap
+* * Util
+
 
 Integração entre todos os modelos de documentos eletrônicos do SPED
 
