@@ -1,10 +1,12 @@
 
 Requisitos Básicos
-PSR-2
-SOLID
-namespaces
-autoload
-composer
+****
+
+* PSR-2
+* SOLID
+* namespaces
+* autoload
+* composer
 
 O projeto será dividido em várias subclasses como já esta ocorrendo
 
