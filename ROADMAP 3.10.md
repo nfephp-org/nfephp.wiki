@@ -1,11 +1,25 @@
+## ROADMAP 3.10
 
-### Requisitos Básicos
+Este roadmap exibe uma visão geral dos objetivos para tornar a versão 3.10 estável e adequada as próximas versões.
 
-* PSR-2
-* SOLID
-* namespaces
-* autoload
-* composer
+### Objetivos Gerais
+
+Esta versão apresenta muitas alterações em relação as versões anteriores e muito mais ainda serão introduzidas ainda nessa versão até que se torne estável.
+É se suma importância que sejam integrados sob uma base comum todos os elementos do SPED (NFe, CTe, MDFe, CLe, ...) pois todos esses serviços foram estruturados de forma semelhante.
+
+## Objetivos Básicos
+
+* Adequação completa aos padrões PSR-0, PSR-1, PSR-2, PSR-3 e PSR-4
+* Aplicação dos conceitos "SOLID" no desenvolvimento do código
+* Uso dos "namespaces"
+* Uso do composer
+* Montagem de "interfaces" ou "facades" para integrar todos os elementos do SPED
+* TDD e PHPUnit
+
+## Cooperação
+
+É necessário que haja um "coordenador" para cada um dos blocos que faça a analise das contribuições para o seu bloco e autorize o não o "pull request".
+Infelizmente hoje não temos ninguém para cuidar "oficialmente" dos blocos "CTe, NFSe, MDFe, CLe"
 
 ## Compartimentação do código
 O projeto será dividido em várias subclasses como já esta ocorrendo.
