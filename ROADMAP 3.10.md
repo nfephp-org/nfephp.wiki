@@ -29,14 +29,14 @@ O projeto será dividido em vários subprojetos, como já esta ocorrendo.
 * NFSe - Nota Fiscal de Serviços (ISS das Prefeituras)
 * CLe - Capa de Lote de NFe
 * Common - Conjunto de classes comuns aos projetos
-** Certificate - Conjunto de classes para Certificados Digitais A1
-** Components - Conjunto de classes 
-** DateTime - Conjunto de classes para tratamento de campos Data e Time
-** Document - Conjunto de classes auxiliares na criação de documentos
-** Exception - Conjunto de classes para exceções
-** Mail - Conjunto de classes para envio e busca de emails
-** Soap - Conjunto de classes para comunicação SOAP
-** Util - Conjunto de classes utilitárias
+  - Certificate - Conjunto de classes para Certificados Digitais A1
+  - Components - Conjunto de classes 
+  - DateTime - Conjunto de classes para tratamento de campos Data e Time
+  - Document - Conjunto de classes auxiliares na criação de documentos
+  - Exception - Conjunto de classes para exceções
+  - Mail - Conjunto de classes para envio e busca de emails
+  - Soap - Conjunto de classes para comunicação SOAP
+  - Util - Conjunto de classes utilitárias
 
 
 Integração entre todos os modelos de documentos eletrônicos do SPED
