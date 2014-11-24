@@ -22,26 +22,26 @@ Esta versão apresenta muitas alterações em relação as versões anteriores e
 Infelizmente hoje não temos ninguém para cuidar "oficialmente" dos blocos "CTe, NFSe, MDFe, CLe"
 
 ## Compartimentação do código
-O projeto será dividido em várias subclasses como já esta ocorrendo.
-* NFe
-* CTe
-* MDFe
-* NFSe
-* CLe
-* Common
-* * Certificate
-* * Components
-* * DateTime
-* * Document
-* * Exception
-* * Mail
-* * Soap
-* * Util
+O projeto será dividido em vários subprojetos, como já esta ocorrendo.
+* NFe - Nota Fiscal (com ICMS)
+* CTe - Conhecimento de Transporte
+* MDFe - Manifesto de Documentos Fiscais
+* NFSe - Nota Fiscal de Serviços (ISS das Prefeituras)
+* CLe - Capa de Lote de NFe
+* Common - Conjunto de classes comuns aos projetos
+* * Certificate - Conjunto de classes para Certificados Digitais A1
+* * Components - Conjunto de classes 
+* * DateTime - Conjunto de classes para tratamento de campos Data e Time
+* * Document - Conjunto de classes auxiliares na criação de documentos
+* * Exception - Conjunto de classes para exceções
+* * Mail - Conjunto de classes para envio e busca de emails
+* * Soap - Conjunto de classes para comunicação SOAP
+* * Util - Conjunto de classes utilitárias
 
 
 Integração entre todos os modelos de documentos eletrônicos do SPED
 
-Todos os documentos eletrônicos do SPED usam coisas em comum e é "IMPERATIVO" que as duplicações dos códigos sejam removidas
+Todos os documentos eletrônicos do SPED usam coisas em comum e é "IMPERATIVO" que as duplicações dos códigos sejam removidas.
 
-Todas as classes de comunicação com a SEFAZ devem prover os mesmos métodos atraves de uma interface única
+Todas as classes de comunicação com a SEFAZ devem prover os mesmos métodos através de uma interface única
 
