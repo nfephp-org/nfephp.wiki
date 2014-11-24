@@ -5,7 +5,7 @@ Este roadmap exibe uma visão geral dos objetivos para tornar a versão 3.10 est
 ### Objetivos Gerais
 
 Esta versão apresenta muitas alterações em relação as versões anteriores e muito mais ainda serão introduzidas ainda nessa versão até que se torne estável.
-É se suma importância que sejam integrados sob uma base comum todos os elementos do SPED (NFe, CTe, MDFe, CLe, ...) pois todos esses serviços foram estruturados de forma semelhante.
+É de suma importância que sejam integrados sob uma base comum todos os elementos do SPED (NFe, CTe, MDFe, CLe, ...) pois todos esses serviços foram estruturados de forma semelhante.
 
 ## Objetivos Básicos
 
