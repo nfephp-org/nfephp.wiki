@@ -1,6 +1,6 @@
 ToolsNFe.php
 ====
-Classe principal para a comunicação com a SEFAZ
+Classe principal para a comunicação com a SEFAZ, branch develop, versão 4.0-dev, esta classe está em fase beta-test.
 
 Métodos
 =====
