@@ -19,3 +19,16 @@ Veja algumas funções desempenhada pela API NFePHP.
 * Impressão da DANFE (em uma ou mais páginas, class DanfeNFePHP.class.php). 
 * Envio da NFe (protocolada) para o destinatário, via e-mail (class MailNFePHP.class.php).
 * Manutenção dos arquivos XML.
+
+Classes Principais NFe
+====
+[NFe\ToolsNFe](https://github.com/nfephp-org/nfephp/wiki/ToolsNFe-(4.0-dev))
+[NFe\ConvertNFe]
+[NFe\MakeNFe]
+
+Classes Auxiliares NFe
+====
+[NFe\MailNFe]
+[NFe\ReturnNFe]
+[NFe\IdentifyNFe]
+[NFe\PrintNFe]
