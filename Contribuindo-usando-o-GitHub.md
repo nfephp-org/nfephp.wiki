@@ -1,5 +1,13 @@
 Para contribuir com código, a forma mais adequada é usar o **GitHub** e o **git** ao invés de enviar as correções via email ou para a lista de discussões.
 
+No GitHub existem várias branchs e tags, as principais são:
+
+**master** - aqui está o código atual, em master devemos apenas corrigir BUGS e incluir apenas funções necessárias ao funcionamento da API e não introduzir novas facilidades
+
+**develop** - aqui estão as classes refatoradas e sendo refatoradas é o ambiente de testes, onde o desenvolvimento de novas facilidades e estruturas é feito
+
+Sempre que uma nova versão sair de **develop** para **master** o que está em master irá passar para uma nova branch ou tag, para referencia de versões anteriores. Essas versões são causadas principalmente por alterações nos padrões da SEFAZ.
+
 O Git é uma ferramenta com enorme quantidade de recursos, e funciona muito bem em **linha de comando** e é dessa forma que devemos utiliza-la, tanto no Linux como no Windows. Não vou dizer que é "simples" mas também não é nenhum "bicho de sete cabeças". 
 
 Para poder começar a colaborar usando o Git, alguns cadastros, instalações e ajustes devem ser feitos para preparar o ambiente para o sistema de versões  e alguns conceitos deverão ser entendidos, mas isso pode ser feito aos poucos.  
@@ -98,9 +106,15 @@ Copie e cole sem mudar ABSOLUTAMENTE nada e clique em "Add Key", será solicitad
 Para copiar o repositório remoto (no GitHub) para o seu repositório local (a pasta criada) use o comando abaixo
 
 ``` sh
+git checkout master
 git pull origin master
 ```
-Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para sua pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. Agora temos condições de contribuir com alterações e correções no código.
+Esse comando "puxa" todo o conteúdo do repositório remoto (GitHub) para sua pasta local. Se tudo correu bem você agora pode ver todos os arquivos sendo baixados. Agora temos condições de contribuir com alterações e correções no código. Repita para develop
+
+``` sh
+git checkout develop
+git pull origin develop
+```
 
 _Nota: Não use esse diretório como base para seus testes faça uma cópia de trabalho e quando estiver satisfeito com as mudanças copie-as para esse diretório, para evitar sujeira e erros._
 
@@ -135,7 +149,7 @@ git reset --hard HEAD~1
 Se você tiver cometido um erro e queira remover seu "commit" e as alterações efetuadas mas ainda não enviadas para o GitHub, pode usar o comando acima. 
 
 ``` sh
-git push origin master
+git push origin master (ou develop)
 ```
 Esse comando envia a alteração para o seu repositório no GitHub
 
@@ -150,19 +164,9 @@ Pronto sua contribuição foi feita, agora depende no mantenedor aceita-la ou n�
 ## Mantendo seu repositório sincronizado com o do mantenedor
 
 ``` sh
-git checkout -b upstream/master
+git fetch upstream
 ```
-Este comando cria um novo branch, onde será colocado o pacote original do mantenedor
-
-``` sh
-git remote add upstream git://github.com/nfephp-org/nfephp.git
-```
-Este comando indica qual é a fonte de dados do repositório do mantenedor
-
-``` sh
-git pull upstream master
-```
-Este comando baixa os arquivos do repositório do mantenedor. **ATENÇÃO** Este comando, e os indicados abaixo, deverão ser repetidos, digamos, diariamente, ou minimamente antes de fazer qualquer alteração em seu repositório, para manter seu repositório local sincronizado com o do mantenedor.  
+Este atualiza o pacote original do mantenedor
 
 ``` sh
 git checkout master
@@ -174,5 +178,5 @@ git merge upstream/master
 ```
 Este comando "funde" o repositório do mantenedor com o seu repositório master local
 
-
+Faça o mesmo apenas alterando master por develop caso esteja trabalhando com o diretório de desenvolvimento.
  
