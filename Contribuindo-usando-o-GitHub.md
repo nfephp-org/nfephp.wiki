@@ -118,6 +118,28 @@ git pull origin develop
 
 _Nota: Não use esse diretório como base para seus testes faça uma cópia de trabalho e quando estiver satisfeito com as mudanças copie-as para esse diretório, para evitar sujeira e erros._
 
+## Carregando o repositório origem
+
+Para manter seu fork atualizado é necessário configurar um branch "upstream" com o repositório origem do seu fork. Para isso faça:
+
+``` sh
+git remote add upstream git@github.com:nfephp-org/nfephp.git
+git fetch upstream
+```
+Sempre antes de iniciar qualquer modificação atualize seu fork 
+
+``` sh
+git checkout master
+git fetch upstream
+git merge upstream/master
+git push origin master
+
+git checkout develop
+git fetch upstream
+git merge upstream/develop
+git push origin develop
+```
+
 ## Contribuindo com código
 
 Faça as correções, alterações e mudanças que desejar e as coloque nessa pasta (nosso repositório local). Usuários do windows devem atentar para alguns cuidados :
