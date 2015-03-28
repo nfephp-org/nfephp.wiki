@@ -1,4 +1,4 @@
-O [composer](https://getcomposer.org/) é uma excelente ferramenta disponível para usuários e desenvolvedores de PHP, permiti que sejam instalados pacotes (bibliotecas, frameworks, classes, etc.) com comandos simples.
+O [composer](https://getcomposer.org/) é uma excelente ferramenta disponível para usuários e desenvolvedores de PHP, ele permite que sejam instalados pacotes (bibliotecas, frameworks, classes, etc.) com comandos simples.
 
 ## Pré-requisitos (para composer e o NFePHP)
 
@@ -81,4 +81,12 @@ Bom já vimos a parte básica, mas para que isso funcione necessitamos do arquiv
 O que mais interessa nesse arquivo são os campos "require" e "autoload" que vão definir os pacotes e como serão encontrados pelo autoload.
 
 A partir da instalação todo o conteúdo da pasta "vendor" fica disponível para o uso de seu sistema, e não haverá repetição ou duplicação de pacotes (ou classes). Voce deve atentar para os possíveis erros devido a incompatibilidades de pacotes e garantir que apenas utilize os que são compatíveis entre si.
+
+Então para usar a API NFePHP em sua versão develop é só incluir no require:
+```json
+"require": {
+		"laravel/framework": "5.0.*",
+		"nfephp-org/nfephp": "dev-develop"
+	},
+```
 
