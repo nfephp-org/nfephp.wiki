@@ -89,3 +89,16 @@ Então para usar a API NFePHP em sua versão develop é só incluir no require:
 	},
 ```
 
+Vamos dizer que agora você quer usar o TCPDF do Nicola Asuni em sua aplicação, como seria feito ?
+
+```json
+"require": {
+    "tecnick.com/tcpdf": "dev-master"
+},
+```
+
+Após colocar o pacote desejado no composer.json é só executar novamente:
+
+    composer update
+
+Próximo "Como usar o autoload"
