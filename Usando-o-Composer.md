@@ -11,8 +11,9 @@ Para instalar globalmente execute como root:
     mv composer.phar /usr/local/bin/composer
 
 Periodicamente você terá que atualizar esse arquivo do composer para isso é só executar, como root:
+    composer self-update
 
-   composer self-update
+
 
 
 
