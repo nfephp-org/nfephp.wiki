@@ -85,7 +85,6 @@ A partir da instalação todo o conteúdo da pasta "vendor" fica disponível par
 Então para usar a API NFePHP em sua versão develop é só incluir no require:
 ```json
 "require": {
-		"laravel/framework": "5.0.*",
 		"nfephp-org/nfephp": "dev-develop"
 	},
 ```
