@@ -40,7 +40,7 @@ Bom já vimos a parte básica, mas para que isso funcione necessitamos do arquiv
 	"type": "project",
 	"require": {
 		"laravel/framework": "5.0.*",
-                "nfephp-org/nfephp": "dev-develop"
+		"nfephp-org/nfephp": "dev-develop"
 	},
 	"require-dev": {
 		"phpunit/phpunit": "~4.0",
@@ -79,7 +79,6 @@ Bom já vimos a parte básica, mas para que isso funcione necessitamos do arquiv
 }
 ```
 O que mais interessa nesse arquivo são os campos "require" e "autoload" que vão definir os pacotes e como serão encontrados pelo autoload.
-
 
 
 
