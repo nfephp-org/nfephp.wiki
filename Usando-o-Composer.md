@@ -2,7 +2,7 @@ O [composer](https://getcomposer.org/) é uma excelente ferramenta disponível p
 
 ## Pré-requisitos (para composer e o NFePHP)
 
-    apt-get install curl php5 php5-cli php5-gd php5-curl php5-mcrypt php5-xdebug 
+    apt-get install curl php5 php5-cli php5-gd php5-curl php5-mcrypt php5-xdebug git-core 
 
 Para instalar eu recomendo a instalação GLOBAL, dessa forma podemos ter várias aplicações em diferentes repositórios (ou pastas) usando um mesmo instalador (composer.phar).
 Para instalar globalmente execute como root:
