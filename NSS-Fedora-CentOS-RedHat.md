@@ -15,3 +15,11 @@ openssl rsa -in certKEY.pem -out nova_priKEY.pem
 ```
 Veja que não é apenas uma questão de cabeçalho é uma nova forma de codificação.
 NOTA: certKEY.pem é o certificado completo criado pela API em formato PEM. E a nova_priKEY.pem é a chave privada no padrão RSA que pode ser usado tanto pelo OpenSSL como pelo NSS.
+
+Uma forma de fazer essa conversão em PHP é:
+
+```
+// Convert private key to RSA ("traditional" / "SSLeay" / "RSA PRIVATE KEY") format
+exec('echo '.escapeshellarg($priKey).' | openssl rsa -outform PEM 2>/dev/null', $output, $return_var);
+$traditionalSslKey = implode("\n", $output);
+```
