@@ -5,3 +5,10 @@ Em ambiente linux é possível usar o comando abaixo para baixar o arquivo WSDL 
 ```
 curl -k -v -4 --cert certKEY.pem --key priKEY.pem https://homologacao.nfe.fazenda.sp.gov.br/ws/nfestatusservico2.asmx?WSDL
 ```
+
+Outros problemas podem também ser identificados usando o OpenSSL para verificar as condições durante o handshake, como certificadoras aceitas e protocolos.
+
+```
+openssl s_client -debug -connect <URLdo servidor>:443 -cert certKEY.pem -key priKEY.pem
+```
+O retorno desse comando é bem extenso portanto é interessante envia-lo para um arquivo para ser analisado  com detalhes.
