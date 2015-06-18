@@ -1,6 +1,6 @@
 As vezes temos problemas de acesso aos webservices devido a versões e compilações das bibliotecas e até falhas nas estruturas dos certificados e no protocolo de criptografia usado pelas SEFAZ. 
 
-Em ambiente linux é possível usar o comando abaixo para baixar o arquivo WSDL do webservice e cvom isso verificar se as condições (e bibliotecas) do seu sistema operacional estão funcionais.
+Em ambiente linux é possível usar o comando abaixo para baixar o arquivo WSDL do webservice e com isso verificar se as condições (e bibliotecas) do seu sistema operacional estão funcionais.
 
 ```
 curl -k -v -4 --cert certKEY.pem --key priKEY.pem https://homologacao.nfe.fazenda.sp.gov.br/ws/nfestatusservico2.asmx?WSDL
