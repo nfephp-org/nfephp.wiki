@@ -1,0 +1,30 @@
+Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
+
+##Ambiente
+.Vagrant
+.Git
+.SublimeText
+.NetBeans
+.nginx
+.apache2
+
+##PHP
+.Composer
+.Laravel
+.XDebug
+.HHVM
+.FastCgi
+
+##Javascript (client and server)
+.npm
+.NodeJs
+.Bower
+.GulpJs
+.GruntJs
+.Yeoman
+.DuoJs
+.VueJs
+
+##Browser
+.Firebug
+.Postman
