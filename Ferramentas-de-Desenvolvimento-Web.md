@@ -7,6 +7,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * NetBeans
 * nginx
 * apache2
+* Laravel Homestead
 
 ##PHP
 * Composer
