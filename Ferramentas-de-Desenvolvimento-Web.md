@@ -10,7 +10,8 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##PHP
 * Composer
-* Laravel
+* Laravel 5
+* Laravel 5 Envoy
 * XDebug
 * HHVM
 * FastCgi
