@@ -15,6 +15,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * XDebug
 * HHVM
 * FastCgi
+* JShrink (PHP project)
 
 ##Javascript (client and server)
 * npm
