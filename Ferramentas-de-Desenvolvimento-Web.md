@@ -2,44 +2,44 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##Ambiente
 * [Vagrant](https://www.vagrantup.com/)
-* Git
-* SublimeText
-* NetBeans
-* nginx
-* apache2
-* Laravel Homestead
+* [Git](https://git-scm.com/)
+* [SublimeText](http://www.sublimetext.com/)
+* [NetBeans](https://netbeans.org/)
+* [nginx](http://nginx.org/)
+* [apache2](http://www.apache.org/)
+* [Laravel Homestead](http://laravel.com/docs/4.2/homestead)
 
 ##PHP
-* Composer
-* Laravel 5
-* Laravel 5 Envoy
-* XDebug
-* HHVM
-* FastCgi
-* JShrink (PHP project)
-* Zend Framework
-* Slim Framework (micro Restful)
-* Silex Framework (micro Restful)
-* Guzzle (Restful Client PHP)
+* [Composer](https://getcomposer.org/)
+* [Laravel 5](http://laravel.com/)
+* [Laravel 5 Envoy](https://bosnadev.com/2015/01/07/brief-introduction-laravel-envoy/)
+* [XDebug](http://xdebug.org/)
+* [HHVM](http://hhvm.com/)
+* [FastCgi](http://www.fastcgi.com/drupal/)
+* [JShrink (PHP project)](https://github.com/tedious/JShrink)
+* [Zend Framework](http://framework.zend.com/downloads)
+* [Slim Framework (micro Restful)](http://www.slimframework.com/)
+* [Silex Framework (micro Restful)](http://silex.sensiolabs.org/)
+* [Guzzle (Restful Client PHP)](http://guzzle.readthedocs.org/en/latest/overview.html)
 
 ##Javascript (client and server)
-* npm
-* NodeJs
-* Bower
-* GulpJs
-* GruntJs
-* Yeoman
-* DuoJs
-* VueJs
-* JQuery
-* jQuery-Mask-Plugin
-* qz.io (jZebra)
+* [npm](https://www.npmjs.com/)
+* [NodeJs](https://nodejs.org/)
+* [Bower](http://bower.io/)
+* [GulpJs](http://gulpjs.com/)
+* [GruntJs](http://gruntjs.com/)
+* [Yeoman](http://yeoman.io/)
+* [DuoJs](http://duojs.org/)
+* [VueJs](http://vuejs.org/)
+* [JQuery](https://jquery.com/)
+* [jQuery-Mask-Plugin](http://igorescobar.github.io/jQuery-Mask-Plugin/)
+* [qz.io (jZebra)](https://qz.io/)
 
 ##Browser
-* Firebug
-* Postman
-* Advanced Rest Client
+* [Firebug](http://getfirebug.com/)
+* [Postman](https://www.getpostman.com/)
+* [Advanced Rest Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
 
 ##Serviços
-* ViaCep
+* [ViaCep](http://viacep.com.br/)
  
