@@ -1,7 +1,7 @@
 Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##Ambiente
-* (Vagrant)[https://www.vagrantup.com/]
+* [Vagrant](https://www.vagrantup.com/)
 * Git
 * SublimeText
 * NetBeans
