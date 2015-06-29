@@ -27,6 +27,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * VueJs
 * JQuery
 * jQuery-Mask-Plugin
+* qz.io (jZebra)
 
 ##Browser
 * Firebug
