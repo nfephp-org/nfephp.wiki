@@ -25,6 +25,8 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * Yeoman
 * DuoJs
 * VueJs
+* JQuery
+* jQuery-Mask-Plugin
 
 ##Browser
 * Firebug
