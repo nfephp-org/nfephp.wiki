@@ -36,6 +36,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 ##Browser
 * Firebug
 * Postman
+* Advanced Rest Client
 
 ##Serviços
 * ViaCep
