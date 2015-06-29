@@ -19,6 +19,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * Zend Framework
 * Slim Framework (micro Restful)
 * Silex Framework (micro Restful)
+* Guzzle (Restful Client PHP)
 
 ##Javascript (client and server)
 * npm
