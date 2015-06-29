@@ -16,6 +16,9 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * HHVM
 * FastCgi
 * JShrink (PHP project)
+* Zend Framework
+* Slim Framework (micro Restful)
+* Silex Framework (micro Restful)
 
 ##Javascript (client and server)
 * npm
