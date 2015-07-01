@@ -11,7 +11,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Laravel Homestead](http://laravel.com/docs/4.2/homestead)
 * [iReports](http://community.jaspersoft.com/project/ireport-designer)
 * [JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server)
-** [JasperStarter](http://jasperstarter.sourceforge.net/)
+* [JasperStarter](http://jasperstarter.sourceforge.net/)
 
 ##PHP
 * [Composer](https://getcomposer.org/)
