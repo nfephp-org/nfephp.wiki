@@ -5,9 +5,13 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Git](https://git-scm.com/)
 * [SublimeText](http://www.sublimetext.com/)
 * [NetBeans](https://netbeans.org/)
+* [SoapUI](http://www.soapui.org/)
 * [nginx](http://nginx.org/)
 * [apache2](http://www.apache.org/)
 * [Laravel Homestead](http://laravel.com/docs/4.2/homestead)
+* [iReports](http://community.jaspersoft.com/project/ireport-designer)
+* [JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server)
+** [JasperStarter](http://jasperstarter.sourceforge.net/)
 
 ##PHP
 * [Composer](https://getcomposer.org/)
@@ -21,6 +25,9 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Slim Framework (micro Restful)](http://www.slimframework.com/)
 * [Silex Framework (micro Restful)](http://silex.sensiolabs.org/)
 * [Guzzle (Restful Client PHP)](http://guzzle.readthedocs.org/en/latest/overview.html)
+* [JasperPHP](https://github.com/cossou/JasperPHP)
+* [Jasper Client](http://community.jaspersoft.com/project/php-client/resources)
+
 
 ##Javascript (client and server)
 * [npm](https://www.npmjs.com/)
