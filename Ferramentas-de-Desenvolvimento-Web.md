@@ -18,6 +18,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Laravel 5](http://laravel.com/)
 * [Laravel 5 Envoy](https://bosnadev.com/2015/01/07/brief-introduction-laravel-envoy/)
 * [Laravel PingPong Sky](http://sky.pingpong-labs.com/docs/2.1/installation)
+* [Laravel ACL Defender](https://github.com/artesaos/defender)
 * [XDebug](http://xdebug.org/)
 * [HHVM](http://hhvm.com/)
 * [FastCgi](http://www.fastcgi.com/drupal/)
