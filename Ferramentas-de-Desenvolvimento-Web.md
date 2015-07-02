@@ -38,9 +38,12 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Yeoman](http://yeoman.io/)
 * [DuoJs](http://duojs.org/)
 * [VueJs](http://vuejs.org/)
-* [JQuery](https://jquery.com/)
-* [jQuery-Mask-Plugin](http://igorescobar.github.io/jQuery-Mask-Plugin/)
 * [qz.io (jZebra)](https://qz.io/)
+* [jQuery](https://jquery.com/)
+* [jQueryUI](https://jqueryui.com/)
+* [jQuery-Mask-Plugin](http://igorescobar.github.io/jQuery-Mask-Plugin/)
+* [Select2](https://select2.github.io/announcements-4.0.html)
+* [Bootstrap](http://getbootstrap.com/)
 
 ##Browser
 * [Firebug](http://getfirebug.com/)
