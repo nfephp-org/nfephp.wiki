@@ -49,6 +49,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Firebug](http://getfirebug.com/)
 * [Postman](https://www.getpostman.com/)
 * [Advanced Rest Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
+* [xDebug Helper](https://chrome.google.com/webstore/search/xdebug)
 
 ##Serviços
 * [ViaCep](http://viacep.com.br/)
