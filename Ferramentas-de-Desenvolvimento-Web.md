@@ -8,6 +8,8 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [SoapUI](http://www.soapui.org/)
 * [nginx](http://nginx.org/)
 * [apache2](http://www.apache.org/)
+* [HHVM](http://hhvm.com/)
+* [FastCgi](http://www.fastcgi.com/drupal/)
 * [Laravel Homestead](http://laravel.com/docs/4.2/homestead)
 * [iReports](http://community.jaspersoft.com/project/ireport-designer)
 * [JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server)
@@ -20,8 +22,6 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Laravel PingPong Sky](http://sky.pingpong-labs.com/docs/2.1/installation)
 * [Laravel ACL Defender](https://github.com/artesaos/defender)
 * [XDebug](http://xdebug.org/)
-* [HHVM](http://hhvm.com/)
-* [FastCgi](http://www.fastcgi.com/drupal/)
 * [JShrink (PHP project)](https://github.com/tedious/JShrink)
 * [Zend Framework](http://framework.zend.com/downloads)
 * [Slim Framework (micro Restful)](http://www.slimframework.com/)
@@ -29,7 +29,6 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Guzzle (Restful Client PHP)](http://guzzle.readthedocs.org/en/latest/overview.html)
 * [JasperPHP](https://github.com/cossou/JasperPHP)
 * [Jasper Client](http://community.jaspersoft.com/project/php-client/resources)
-
 
 ##Javascript (client and server)
 * [npm](https://www.npmjs.com/)
