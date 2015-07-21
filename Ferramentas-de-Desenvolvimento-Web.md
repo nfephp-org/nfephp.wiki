@@ -31,6 +31,13 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Jasper Client](http://community.jaspersoft.com/project/php-client/resources)
 * [Robo.li](http://robo.li/)
 
+##Linguagem PHP
+* [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/pt-BR/PSR-0.md)
+* [PSR-2](http://www.php-fig.org/psr/psr-2/pt-br/)
+* [PSR-4](http://www.php-fig.org/psr/psr-4/)
+* [Traits](http://php.net/manual/pt_BR/language.oop5.traits.php)
+* [Princípios SOLID](http://code.tutsplus.com/pt/tutorials/solid-part-1-the-single-responsibility-principle--net-36074)
+
 ##Javascript (client and server)
 * [npm](https://www.npmjs.com/)
 * [NodeJs](https://nodejs.org/)
