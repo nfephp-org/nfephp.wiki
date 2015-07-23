@@ -4,7 +4,7 @@ Estou dando uma olhada na NFePHP e resolvi fazer uns testes. Meu ambiente é Win
 require_once "Mail.php";
 * Ocorreu um erro com o PHP Open SSL: Criei a linha abaixo na lista de extensões do PHP (PHP.INI)
 extension=php_openssl.dll
-* Ocorreu um problema com o caminho do diretório NFE : Informei o caminho escapando as barras invertidas, exemplo: "C:\\xampp\\htdocs\\minhaempresa\\nfe"
+* Ocorreu um problema com o caminho do diretório NFE : Informei o caminho escapando as barras invertidas, exemplo: `"C:\\xampp\\htdocs\\minhaempresa\\nfe"`
 No caminho da logomarca também pode ocorrer esse problema.
 * Ocorreu um erro ao tentar carregar o módulo CURL do PHP : Criei a linha abaixo na lista de extensões do PHP (PHP.INI)
 extension=php_curl.dll
