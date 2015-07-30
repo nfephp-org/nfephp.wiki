@@ -70,6 +70,6 @@
     chown -R www-data.www-data /nfe
     ```
 
-12. Configure o `config.php` manualmente ou acesse pelo browser o `install.php` do NFePHP. Ex: `http://<seu servidor>/minhaApp/nfephp/install.php`.
+12. Configure o `config/config.php` manualmente ou acesse pelo browser o `install.php` do NFePHP. Ex: `http://<seu servidor>/minhaApp/nfephp/install.php`.
 13. Ajuste o código da sua aplicação para usar a NFePHP.
 14. Pronto é só usar.
