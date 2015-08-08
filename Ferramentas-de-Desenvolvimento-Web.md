@@ -32,6 +32,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Robo.li](http://robo.li/)
 
 ##Linguagem PHP
+* [PHP do Jeito Certo](http://br.phptherightway.com/#site-header)
 * [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/pt-BR/PSR-0.md)
 * [PSR-2](http://www.php-fig.org/psr/psr-2/pt-br/)
 * [PSR-4](http://www.php-fig.org/psr/psr-4/)
