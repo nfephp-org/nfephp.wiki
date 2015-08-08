@@ -40,6 +40,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Princípios SOLID](http://code.tutsplus.com/pt/tutorials/solid-part-1-the-single-responsibility-principle--net-36074)
 
 ##Javascript (client and server)
+* [AngularJS](https://angularjs.org/)
 * [npm](https://www.npmjs.com/)
 * [NodeJs](https://nodejs.org/)
 * [Bower](http://bower.io/)
