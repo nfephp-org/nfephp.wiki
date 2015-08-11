@@ -7,7 +7,7 @@ Esta versão apresenta muitas alterações em relação as versões anteriores e
 É de suma importância que sejam integrados sob uma base comum todos os elementos do SPED (NFe, CTe, MDFe, CLe, ...) pois todos esses serviços foram estruturados de forma semelhante.
 
 ## Objetivos Básicos
-* Adequação completa aos padrões PSR-0, PSR-1, PSR-2, PSR-3 e PSR-4
+* Adequação completa aos padrões PSR-1, PSR-2, PSR-3 e PSR-4
 * Aplicação dos conceitos "SOLID" no desenvolvimento do código
 * Uso dos "namespaces"
 * Uso do composer
