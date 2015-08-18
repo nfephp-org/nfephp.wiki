@@ -1,7 +1,7 @@
 Codeigniter
 ====
 
-Exemplo de composer.json paar incluir a API em aplicação CodeIgniter (contribuição Andreus Timm)
+Exemplo de composer.json para incluir a API em aplicação CodeIgniter (contribuição Andreus Timm)
 
 ```
 {
