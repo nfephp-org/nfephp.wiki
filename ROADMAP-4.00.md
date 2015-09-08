@@ -1,10 +1,10 @@
-# ROADMAP 3.10
+# ROADMAP 4.00
 
 Este roadmap exibe uma visão geral dos objetivos para tornar a versão 3.10 estável e adequada as próximas versões.
 
 ## Objetivos Gerais
 Esta versão apresenta muitas alterações em relação as versões anteriores e muito mais ainda serão introduzidas ainda nessa versão até que se torne estável.
-É de suma importância que sejam integrados sob uma base comum todos os elementos do SPED (NFe, CTe, MDFe, CLe, ...) pois todos esses serviços foram estruturados de forma semelhante.
+É de suma importância que sejam integrados sob uma base comum todos os elementos do SPED (NFe, NFCe, CTe, MDFe, CLe, GNRE, EFD, NFSe, ...) pois todos esses serviços foram estruturados de forma semelhante.
 
 ## Objetivos Básicos
 * Adequação completa aos padrões PSR-1, PSR-2, PSR-3 e PSR-4
@@ -24,11 +24,13 @@ Infelizmente hoje não temos ninguém para cuidar "oficialmente" dos blocos "CTe
 
 ## Compartimentação do código
 O projeto será dividido em vários subprojetos, como já esta ocorrendo.
-* NFe - Nota Fiscal (com ICMS)
-* CTe - Conhecimento de Transporte
+* NFe  - Nota Fiscal (com ICMS)
+* CTe  - Conhecimento de Transporte
 * MDFe - Manifesto de Documentos Fiscais
 * NFSe - Nota Fiscal de Serviços (ISS das Prefeituras)
-* CLe - Capa de Lote de NFe
+* CLe  - Capa de Lote de NFe
+* GNRE - Guia Nacional de Recolhimento de Tributos Estaduais
+* EFD  - Contribuições - arquivo digital instituído no Sistema Publico de Escrituração Digital
 * Common - Conjunto de classes comuns aos projetos
   - Certificate - Conjunto de classes para Certificados Digitais A1
   - Components - Conjunto de classes 
@@ -45,4 +47,3 @@ Integração entre todos os modelos de documentos eletrônicos do SPED
 Todos os documentos eletrônicos do SPED usam coisas em comum e é "IMPERATIVO" que as duplicações dos códigos sejam removidas.
 
 Todas as classes de comunicação com a SEFAZ devem prover os mesmos métodos através de uma interface única
-
