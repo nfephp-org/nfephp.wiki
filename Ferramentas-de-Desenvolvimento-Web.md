@@ -16,7 +16,6 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [JasperStarter](http://jasperstarter.sourceforge.net/)
 
 ##PHP
-* [PHP Fig](http://www.php-fig.org/)
 * [Composer](https://getcomposer.org/)
 * [Laravel 5](http://laravel.com/)
 * [Laravel 5 Envoy](https://bosnadev.com/2015/01/07/brief-introduction-laravel-envoy/)
@@ -34,6 +33,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##Linguagem PHP
 * [PHP do Jeito Certo](http://br.phptherightway.com/#site-header)
+* [PHP Fig](http://www.php-fig.org/)
 * [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/pt-BR/PSR-0.md)
 * [PSR-2](http://www.php-fig.org/psr/psr-2/pt-br/)
 * [PSR-4](http://www.php-fig.org/psr/psr-4/)
