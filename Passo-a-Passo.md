@@ -21,7 +21,10 @@ _NOTA: Alguns sistemas podem instalar versões incompatíveis ou com "BUGS" dess
 Instalação
 ====
 
-A instalação da API pode e deve ser feita preferencialmente com o auxilio do [composer](https://getcomposer.org/). É importante ver que esse gerenciador de pacotes facilita enormemente o trabalho de qualquer programador. O indice de pacotes disponibilizados para o composer está em [Packgist](https://packagist.org/). Ao usar o packagist e o composer você deve ter uma atenção redobrada pois existem muitos "forks" (copias) de projetos e em geral esses "forks" foram alterados de alguma maneira ou não são mantidos atualizados então "tome cuidado". 
+A instalação da API pode e deve ser feita preferencialmente com o auxilio do [composer](https://getcomposer.org/). É importante ver que esse gerenciador de pacotes facilita enormemente o trabalho de qualquer programador.
+
+O indice de pacotes disponibilizados para o composer está em [Packgist](https://packagist.org/). Ao usar o packagist e o composer você deve ter uma atenção redobrada pois existem muitos "forks" (copias) de projetos e em geral esses "forks" foram alterados de alguma maneira ou não são mantidos atualizados então "tome cuidado". 
+
 O nosso projeto pode ser visualizado em [NFePHP-ORG](https://packagist.org/packages/nfephp-org/nfephp) no packagist. Veja que todas as versões do projeto aparecem na página, e muitas outras informações.
 Para baixar o pacote e todas as suas dependências de uma só vez é só ir para a raiz de seu sistema e executar o comando:  
 ```
