@@ -14,8 +14,9 @@ O ambiente para a instalação da API deve conter os requisitos indicados no arq
 É isso ai você tem que conhecer e entender o composer.json, para isso veja o [Composer Cheat Sheet for developers](http://composer.json.jolicode.com/)
 Muitos desses módulos do PHP não são instalados por default e necessitam de instalação orientada [Instalação do PHP](https://github.com/nfephp-org/nfephp/wiki/Instala%C3%A7%C3%A3o).
 
-Mas uma vez que os componentes estejam instalados a API deve funcionar sem problemas. 
-NOTA: Alguns sistemas podem instalar versões incompatíveis ou com "BUGS" desses módulos, especialmente aqueles usados para a comunicação (cURL) e o que usa os certificados digitais (OpenSSL). Mais a frente iremos falar disso novamente.
+Mas uma vez que os componentes estejam instalados a API deve funcionar sem problemas.
+ 
+__NOTA: Alguns sistemas podem instalar versões incompatíveis ou com "BUGS" desses módulos, especialmente aqueles usados para a comunicação (cURL) e o que usa os certificados digitais (OpenSSL). Mais a frente iremos falar disso novamente.
 
 Instalação
 ====
