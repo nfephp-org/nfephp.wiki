@@ -16,7 +16,7 @@ Muitos desses módulos do PHP não são instalados por default e necessitam de i
 
 Mas uma vez que os componentes estejam instalados a API deve funcionar sem problemas.
  
-__NOTA: Alguns sistemas podem instalar versões incompatíveis ou com "BUGS" desses módulos, especialmente aqueles usados para a comunicação (cURL) e o que usa os certificados digitais (OpenSSL). Mais a frente iremos falar disso novamente.
+_NOTA: Alguns sistemas podem instalar versões incompatíveis ou com "BUGS" desses módulos, especialmente aqueles usados para a comunicação (cURL) e o que usa os certificados digitais (OpenSSL). Mais a frente iremos falar disso novamente._
 
 Instalação
 ====
