@@ -30,7 +30,7 @@ Para baixar o pacote e todas as suas dependências de uma só vez é só ir para
 ```
 composer require nfephp-org/nfephp dev-develop
 ```
-Veja que com esse comando será criado um arquivo denominado "composer.json" e uma pasta chamada "vendor" e dentro dessa pasta "vendor" serão instalados todos as pastas da API de suas dependências.
+Veja que com esse comando será criado um arquivo denominado "composer.json" e uma pasta chamada "vendor" e dentro dessa pasta "vendor" serão instalados todas as pastas da API de suas dependências.
 Agora vamos dizer que houve uma alteração, uma correção de "BUG" e você precisa atualizar o NFePHP, é só dar o seguinte comando:
 ```
 composer update
