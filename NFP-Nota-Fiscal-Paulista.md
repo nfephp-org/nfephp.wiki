@@ -6,6 +6,7 @@ A Nota Fiscal Paulista, que não tem nada haver com nota fiscal propriamente dit
  - Cupom Fiscal
  - Nota Fiscal (Modelo 1 e 1A)
  - Nota Fiscal Eletrônica
+
 Onde periodicamente você envia os dados dessas notas, desde que o consumidor esteja identificado para que possa se beneficiar do sistema (se não estiver identificado o destinatário com CPF, nome e endereço nem envie)
 
 Você pode encontrar alguma ajuda aqui:
