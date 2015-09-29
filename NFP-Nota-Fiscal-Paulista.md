@@ -9,7 +9,9 @@ A Nota Fiscal Paulista, que não tem nada haver com nota fiscal propriamente dit
 Onde periodicamente você envia os dados dessas notas, desde que o consumidor esteja identificado para que possa se beneficiar do sistema (se não estiver identificado o destinatário com CPF, nome e endereço nem envie)
 
 Você pode encontrar alguma ajuda aqui:
+
 SEFAZ SP
+
 [Manual do Contribuinte e do Contabilista](http://www.nfp.fazenda.sp.gov.br/pdf/mcc.pdf)
 
 [FAQ Técnico](http://www.nfp.fazenda.sp.gov.br/pdf/faqtecnico.pdf)
