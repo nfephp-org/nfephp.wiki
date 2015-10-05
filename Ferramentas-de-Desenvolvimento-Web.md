@@ -23,6 +23,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Laravel PingPong Sky](http://sky.pingpong-labs.com/docs/2.1/installation)
 * [Laravel ACL Defender](https://github.com/artesaos/defender)
 * [XDebug](http://xdebug.org/)
+* [Faker simulador de dados para testes](https://github.com/fzaninotto/Faker)
 * [JShrink (PHP project)](https://github.com/tedious/JShrink)
 * [Zend Framework](http://framework.zend.com/downloads)
 * [Slim Framework (micro Restful)](http://www.slimframework.com/)
@@ -57,6 +58,8 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [jQuery-Mask-Plugin](http://igorescobar.github.io/jQuery-Mask-Plugin/)
 * [Select2](https://select2.github.io/announcements-4.0.html)
 * [Bootstrap](http://getbootstrap.com/)
+* [Ionic](http://ionicframework.com/)
+* [Apache Cordova](https://cordova.apache.org/)
 
 ##Browser
 * [Firebug](http://getfirebug.com/)
