@@ -1,7 +1,7 @@
 Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##Ambiente
-. [Otto](https://ottoproject.io/)
+* [Otto](https://ottoproject.io/)
 * [Vagrant](https://www.vagrantup.com/)
 * [Git](https://git-scm.com/)
 * [SublimeText](http://www.sublimetext.com/)
