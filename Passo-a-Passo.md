@@ -28,7 +28,7 @@ O indice de pacotes disponibilizados para o composer está em [Packgist](https:/
 O nosso projeto pode ser visualizado em [NFePHP-ORG](https://packagist.org/packages/nfephp-org/nfephp) no packagist. Veja que todas as versões do projeto aparecem na página, e muitas outras informações.
 Para baixar o pacote e todas as suas dependências de uma só vez é só ir para a raiz de seu sistema e executar o comando:  
 ```
-composer require nfephp-org/nfephp dev-develop
+composer require nfephp-org/nfephp
 ```
 Veja que com esse comando será criado um arquivo denominado "composer.json" e uma pasta chamada "vendor" e dentro dessa pasta "vendor" serão instalados todas as pastas da API de suas dependências.
 Agora vamos dizer que houve uma alteração, uma correção de "BUG" e você precisa atualizar o NFePHP, é só dar o seguinte comando:
@@ -37,5 +37,31 @@ composer update
 ```
 Pronto o composer vai baixar todos os arquivos que sofreram alterações em relação a última instalação. Agora ficou bem fácil manter as coisas funcionando !
 
+Configuração
+====
+Para configurar é necessário editar (criar e/ou editar o config/config.json), para isso foi criada uma página de instalação veja [INSTALL](https://github.com/nfephp-org/nfephp/tree/master/install).
 
- 
+Essa pasta pode ser copiada para qualquer parte acessível do seu sistema e é só acessar a pagina index.php e preencher os dados corretamente.
+
+USO
+====
+A API é dividida em vários blocos : NFe, CTe, MDFe etc..
+
+Para NFe
+====
+As etapas para emitir uma NFe são:
+
+1 - criar o xml (usando a classe [NFe/MakeNFe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/NFe/MakeNFe.php)) veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaMakeNFe.php)
+
+2 - assinar o xml (usando a classe  [NFe/ToolsNFe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/NFe/ToolsNFe.php)) veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaAssinaNFe.php)
+
+3 - validar o xml assinado (usando a classe  [NFe/ToolsNFe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/NFe/ToolsNFe.php)) veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaValidaXml.php)
+
+4 - enviar o lote de NFe para  a Sefaz (usando a classe  [NFe/ToolsNFe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/NFe/ToolsNFe.php)) veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaEnviaLote.php) e pegar o recibo retornado.
+
+5 - como o sistema é assíncrono é necessário buscar o resultado da analise da SEFAZ (usando a classe  [NFe/ToolsNFe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/NFe/ToolsNFe.php)) veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaConsultaRecibo.php)
+
+6 - se a NFe foi aprovada então adicionar o protocolo de autorização ao xml original enviado  (usando a classe  [NFe/ToolsNFe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/NFe/ToolsNFe.php) veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaAddProt.php) 
+
+7 - com o protocolo já anexado então está autorizada a impressão da DANFE (usando a classe auxiliar [Extras/Danfe.php](https://github.com/nfephp-org/nfephp/blob/master/libs/Extras/Danfe.php))  veja o [exemplo](https://github.com/nfephp-org/nfephp/blob/master/exemplos/NFe/4.00testaDanfe.php)
+
