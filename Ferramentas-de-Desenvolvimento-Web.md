@@ -61,6 +61,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Bootstrap](http://getbootstrap.com/)
 * [Ionic](http://ionicframework.com/)
 * [Apache Cordova](https://cordova.apache.org/)
+* [Composer Assets](https://github.com/francoispluchino/composer-asset-plugin)
 
 ##Browser
 * [Firebug](http://getfirebug.com/)
