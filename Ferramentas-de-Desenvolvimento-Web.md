@@ -5,6 +5,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Vagrant](https://www.vagrantup.com/)
 * [Git](https://git-scm.com/)
 * [SublimeText](http://www.sublimetext.com/)
+* [Atom](https://atom.io/)
 * [NetBeans](https://netbeans.org/)
 * [SoapUI](http://www.soapui.org/)
 * [nginx](http://nginx.org/)
