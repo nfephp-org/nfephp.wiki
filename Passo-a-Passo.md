@@ -3,7 +3,7 @@ A intenção desse wiki é indicar quais são os passos principais para usar a A
 Pré-Requisito
 ====
 
-É obrigatório que você seja um programador e tenha um mínimo de experiencia antes de continuar, se não for um programador ### **DESISTA**.
+É obrigatório que você seja um programador e tenha um mínimo de experiencia antes de continuar, se não for um programador **DESISTA**.
 
 Se você não é um programador de php, ou está muito desatualizado com a linguagem, é muito importante de você estude o que está indicado na seção [Linguagem PHP](https://github.com/nfephp-org/nfephp/wiki/Ferramentas-de-Desenvolvimento-Web#Linguagem PHP) da página dos desenvolvedores, antes de continuar.
 
