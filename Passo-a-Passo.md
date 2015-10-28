@@ -37,6 +37,8 @@ composer update
 ```
 Pronto o composer vai baixar todos os arquivos que sofreram alterações em relação a última instalação. Agora ficou bem fácil manter as coisas funcionando !
 
+_**Um ALERTA, para aqueles distraídos, desavisados e simplesmente "BURROS", nunca faça uma atualização dessas em ambiente de produção sem antes testar em ambiente de desenvolvimento.**_
+
 Configuração
 ====
 Para configurar é necessário editar (criar e/ou editar o config/config.json), para isso foi criada uma página de instalação veja [INSTALL](https://github.com/nfephp-org/nfephp/tree/master/install).
