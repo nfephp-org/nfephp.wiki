@@ -10,6 +10,8 @@ Um projeto está em andamento mas ainda não foi testado, que deve permitir o ac
 
 **Aparentemente existe um workaround, que usa o openssl executado via execv(php) para conseguir utilizar o certificado A3.**
 
+**Nao veja isto como um processo simples, pois depende do driver do leitor ser instalado e do engine, da lib openssl configurada para conversar com o engine do leitor. Ou seja, se voce nao tem habilidades tecnicas elevadas, desista! O certificado A1 está baratinho nos correios e na caixa. Mais barato que o trabalho que voce terá, ok?**
+
 Aqui abaixo um exemplo assinando pdf:
 
      exec('openssl smime -md sha256 -binary -outform SMIME -sign -certfile /home/user/full_chain.pem -signer        /home/user/personal.pem -inkey slot_x-id_xxxxxxxxxxxxxxx -keyform engine -in ' . $tempdoc . ' -out ' . $tempsign . ' -  engine pkcs11 -passin pass:123456');
