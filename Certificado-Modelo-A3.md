@@ -9,6 +9,7 @@ Um projeto está em andamento mas ainda não foi testado, que deve permitir o ac
   
 
 **Aparentemente existe um workaround, que usa o openssl executado via execv(php) para conseguir utilizar o certificado A3.**
+
 Aqui abaixo um exemplo assinando pdf:
 
      exec('openssl smime -md sha256 -binary -outform SMIME -sign -certfile /home/user/full_chain.pem -signer        /home/user/personal.pem -inkey slot_x-id_xxxxxxxxxxxxxxx -keyform engine -in ' . $tempdoc . ' -out ' . $tempsign . ' -  engine pkcs11 -passin pass:123456');
