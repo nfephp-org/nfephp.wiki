@@ -22,5 +22,7 @@ Aqui abaixo um exemplo assinando pdf:
 
 * passin: The PIN of your token (after pass:)
 
-*Mais informações* http://linkwi.se/gr-el/blog/blog-inner/qualified-electronic-signatures-pdf-php/
+
+
+*Mais informações:* http://linkwi.se/gr-el/blog/blog-inner/qualified-electronic-signatures-pdf-php/
 
