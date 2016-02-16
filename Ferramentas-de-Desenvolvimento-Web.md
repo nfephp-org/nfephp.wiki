@@ -1,12 +1,16 @@
 Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
+##IDE's
+* [PHPStorm](https://www.jetbrains.com/phpstorm/) - o melhor de todos, muito poderoso e completo !!!
+* [SublimeText](http://www.sublimetext.com/) - muito bom e útil, mas um pouco complexo para aprender.
+* [NetBeans](https://netbeans.org/) - excelente ferramenta, eu gosto muito, debug imbatível.
+* [Brackets](http://brackets.io/) - Ótimo editor para html e javascript e vem com webserver integrado.
+
 ##Ambiente
 * [Otto - evolução do Vagrant](https://ottoproject.io/)
 * [Vagrant](https://www.vagrantup.com/)
 * [Git](https://git-scm.com/)
-* [SublimeText](http://www.sublimetext.com/)
 * [Atom](https://atom.io/)
-* [NetBeans](https://netbeans.org/)
 * [SoapUI](http://www.soapui.org/)
 * [nginx](http://nginx.org/)
 * [apache2](http://www.apache.org/)
@@ -65,6 +69,8 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Composer Assets](https://github.com/francoispluchino/composer-asset-plugin)
 
 ##Browser
+* [Chrome](https://www.google.com.br/chrome/browser/desktop/)
+* [Firefox](https://www.mozilla.org/pt-BR/firefox/new/)
 * [Firebug](http://getfirebug.com/)
 * [Postman](https://www.getpostman.com/)
 * [Advanced Rest Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
