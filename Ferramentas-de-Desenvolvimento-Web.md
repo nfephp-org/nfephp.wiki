@@ -28,6 +28,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Laravel 5 Envoy](https://bosnadev.com/2015/01/07/brief-introduction-laravel-envoy/)
 * [Laravel PingPong Sky](http://sky.pingpong-labs.com/docs/2.1/installation)
 * [Laravel ACL Defender](https://github.com/artesaos/defender)
+* [Apigility](https://apigility.org/)
 * [XDebug](http://xdebug.org/)
 * [Faker simulador de dados para testes](https://github.com/fzaninotto/Faker)
 * [JShrink (PHP project)](https://github.com/tedious/JShrink)
@@ -49,6 +50,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Princípios SOLID](http://code.tutsplus.com/pt/tutorials/solid-part-1-the-single-responsibility-principle--net-36074)
 
 ##Javascript (client and server)
+* [Ionic](http://ionicframework.com/)
 * [AngularJS](https://angularjs.org/)
 * [npm](https://www.npmjs.com/)
 * [NodeJs](https://nodejs.org/)
