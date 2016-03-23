@@ -1,10 +1,11 @@
 Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
-##IDE's
-* [PHPStorm](https://www.jetbrains.com/phpstorm/) - o melhor de todos, muito poderoso e completo !!!
-* [SublimeText](http://www.sublimetext.com/) - muito bom e útil, mas um pouco complexo para aprender.
-* [NetBeans](https://netbeans.org/) - excelente ferramenta, eu gosto muito, debug imbatível.
+##IDE's (eu uso todos)
+* [PHPStorm](https://www.jetbrains.com/phpstorm/) - O Melhor de todos os IDE PHP, muito poderoso e completo !!!
+* [SublimeText](http://www.sublimetext.com/) - Muito bom e útil, mas um pouco complexo para aprender.
+* [NetBeans](https://netbeans.org/) - Excelente ferramenta, eu gosto muito, debug imbatível.
 * [Brackets](http://brackets.io/) - Ótimo editor para html e javascript e vem com webserver integrado.
+* [Haroopad](http://pad.haroopress.com/) - Ótimo editor MarkDown 
 
 ##Ambiente
 * [Otto - evolução do Vagrant](https://ottoproject.io/)
