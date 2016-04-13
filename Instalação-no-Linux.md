@@ -71,7 +71,9 @@
     ```
 
 12. Configure o `config/config.php` manualmente ou acesse pelo browser o `install.php` do NFePHP. Ex: `http://<seu servidor>/minhaApp/nfephp/install.php`.
+
 11,5. Copie seu certificado A1 <arquivo>.pfx dentro da pasta certs.
+
 12. O nfephp usa um arquivo de configuação config.json que fica dentro da pasta config. Esse arquivo é criado pelo instalador na interface web. Ex: `http://<seu servidor>/minhaApp/nfephp/install`. Ajuste todas as opções do instalador e depois salve.
 13. Ajuste o código da sua aplicação para usar a NFePHP.
 14. Pronto é só usar.
