@@ -21,4 +21,12 @@ A partir desse ponto deve-se ter acesso via web na pasta da aplicação, por exe
 A configuração do servidor web, no meu caso o apache não está no escopo desse documento.
 Vá para
 
-     http://localhost/nfephp/install
+    http://localhost/nfephp/install
+
+Deverá aparecer a tela de verificação dos módulos. Caso esteja algum módulo em vermelho deve ser corrigido.   
+Deve-se configurar todas as abas com as respectivas informações.
+A última aba (finalizar) salvará a configuração em um arquivo no formato json.   
+Deve-se dar permissão para o servidor gravar o arquivo no caminho especificado.
+
+    chown www-data:www-data nfephp/config
+
