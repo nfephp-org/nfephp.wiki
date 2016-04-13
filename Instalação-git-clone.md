@@ -20,4 +20,4 @@ Caso você não tenha o composer pegue em https://getcomposer.org/download/
 A partir desse ponto deve-se ter acesso via web na pasta da aplicação, por exemplo http://localhost/nfephp.   
 A configuração do servidor web, no meu caso o apache não está no escopo desse documento.
 Vá para
-    http://localhost/nfephp/install
+     http://localhost/nfephp/install
