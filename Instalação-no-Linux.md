@@ -1,3 +1,5 @@
+Se você já tem o  linux com apache funcionando corretamente pule para o passo 8.
+
 1. Instalar o sistema Linux Debian, básico (veja na internet).
 2. Ajustar os repositórios da distribuição, editando o arquivo `/etc/apt/sources.list`.
 
@@ -55,7 +57,7 @@
     ```
 
 10. Baixar a última versão do NFePHP, usando o Git. 
-    Coloque todos os arquivos e diretórios na a pasta `nfephp` que você criou no passo anterior.
+    Coloque todos os arquivos e diretórios na pasta `nfephp` que você criou no passo anterior.
 
 11. Crie um diretório para conter as notas fiscais.
 
@@ -72,7 +74,7 @@
 
 12. Copie seu certificado A1 `<arquivo>.pfx` dentro da pasta certs.
 
-13. O nfephp usa um arquivo de configuação config.json que fica dentro da pasta config. Esse arquivo é criado pelo instalador na interface web. Ex: `http://<seu servidor>/minhaApp/nfephp/install`. Ajuste todas as opções do instalador e depois salve.
+13. O nfephp usa um arquivo de configuação `config.json` que fica dentro da pasta config. Esse arquivo é criado pelo instalador na interface web. Ex: `http://<seu servidor>/minhaApp/nfephp/install`. Ajuste todas as opções do instalador e depois salve.
 
 14. Ajuste o código da sua aplicação para usar a NFePHP.
 15. Pronto é só usar.
