@@ -26,7 +26,8 @@ Vá para
 Deverá aparecer a tela de verificação dos módulos. Caso esteja algum módulo em vermelho deve ser corrigido.   
 Deve-se configurar todas as abas com as respectivas informações.
 A última aba (finalizar) salvará a configuração em um arquivo no formato json.   
-Deve-se dar permissão para o servidor gravar o arquivo no caminho especificado.
+Se deu erro na hora de salvar, deve-se dar permissão para o servidor gravar o arquivo no caminho especificado.
 
-    chown www-data:www-data nfephp/config
+    sudo chown -R www-data:www-data nfephp/config
 
+Agora sim o arquivo foi salvo corretamente.
