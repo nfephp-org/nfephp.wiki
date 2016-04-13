@@ -30,4 +30,6 @@ Se deu erro na hora de salvar, deve-se dar permissão para o servidor gravar o a
 
     sudo chown -R www-data:www-data nfephp/config
 
-Agora sim o arquivo foi salvo corretamente.
+Agora sim o arquivo foi salvo corretamente.    
+O que de fato o install faz é gerar o arquivo config.json para sua aplicação com seus dados. Caso utilize com mais de uma empresa, é possível criar mais de um arquivo de configuração em pastas separadas.
+
