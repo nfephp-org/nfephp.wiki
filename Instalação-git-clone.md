@@ -24,12 +24,16 @@ Vá para
     http://localhost/nfephp/install
 
 Deverá aparecer a tela de verificação dos módulos. Caso esteja algum módulo em vermelho deve ser corrigido.   
-Deve-se configurar todas as abas com as respectivas informações.
+Deve-se configurar todas as abas com as respectivas informações.    
+Importante nessa etapa ter o certificado da sefaz e configurá-lo corretamente com o caminho, nome do arquivo pfx e a senha para abrir.
 A última aba (finalizar) salvará a configuração em um arquivo no formato json.   
 Se deu erro na hora de salvar, deve-se dar permissão para o servidor gravar o arquivo no caminho especificado.
 
     sudo chown -R www-data:www-data nfephp/config
 
 Agora sim o arquivo foi salvo corretamente.    
-O que de fato o install faz é gerar o arquivo config.json para sua aplicação com seus dados. Caso utilize com mais de uma empresa, é possível criar mais de um arquivo de configuração em pastas separadas.
+O que de fato o install faz é gerar o arquivo config.json para sua aplicação com seus dados. Caso utilize com mais de uma empresa, é possível criar mais de um arquivo de configuração em pastas separadas. esse arquivo será passado posteriormente 
+na chamada da api.
+
+A pasta exemplos tem diversas situações de uso e servem como referência nas chamadas às diversas funcionalidades da api.
 
