@@ -4,7 +4,7 @@ De fato, o NFePHP é uma api e ela não existe por si só. Deve ser utilizada po
 para fazer a comunicação com a Sefaz. Nesse sentido a utilização da aplicação teste desenvolvida pelo roberto é muito
 mais compatível como introdução ao funcionamento do NFePHP. A aplicação teste pode ser vista em 
 
-   https://github.com/robmachado/teste 
+    https://github.com/robmachado/teste 
 
 ## Requisitos
 git   
