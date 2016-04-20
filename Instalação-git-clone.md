@@ -1,5 +1,11 @@
 ## Este documento está em elaboração. Não use!!!!!!!!!!!!
 
+De fato, o NFePHP é uma api e ela não existe por si só. Deve ser utilizada por uma aplicação que chama suas rotinas
+para fazer a comunicação com a Sefaz. Nesse sentido a utilização da aplicação teste desenvolvida pelo roberto é muito
+mais compatível como introdução ao funcionamento do NFePHP. A aplicação teste pode ser vista em 
+
+   https://github.com/robmachado/teste 
+
 ## Requisitos
 git   
 composer   
@@ -36,4 +42,3 @@ O que de fato o install faz é gerar o arquivo config.json para sua aplicação 
 na chamada da api.
 
 A pasta exemplos tem diversas situações de uso e servem como referência nas chamadas às diversas funcionalidades da api.
-
