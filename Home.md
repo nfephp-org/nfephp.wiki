@@ -17,7 +17,7 @@ NFePHP é uma API para ser usada em sistema servidor para o gerenciamento das co
 Este programa é um software livre (GPLv3 ou **LGPLv3**) e é distribuído na esperança que será útil, mas **SEM NENHUMA GARANTIA**; nem mesmo a garantia explícita definida por qualquer VALOR COMERCIAL ou de ADEQUAÇÃO PARA UM PROPÓSITO EM PARTICULAR, veja a Licença Pública Geral GNU para mais detalhes.
 Como é apenas uma API este programa depende de um ERP para poder funcionar adequadamente e somente deve ser usado por PROGRAMADORES com alguma experiência em PHP e ambientes WEB.
 
-ATENÇÃO : Antes de começar estude o [manual da SEFAZ] (http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=qmxgJXfbUhs=)
+ATENÇÃO : Antes de começar estude o [manual da SEFAZ versão 6.00] (http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=URCYvjVMIzI=)
 
 INFO: Nota fiscal Paulista (serviços) veja [NFePHPaulista](https://github.com/reinaldons/NFePHPaulista)
 O modelo de gerenciamento engloba :
