@@ -328,3 +328,20 @@ Parâmetros
 * (string) $cnpj - Número do CNPJ do destinatário ou interessado autorizado a fazer o download
                  caso não seja passado nenhum valor o CNPJ da configuração será usado
 * (array) $aRetorno - Array passado como referência e retorna com os dados de retorno da SEFAZ
+
+sefazManutencaoCsc
+----
+```php
+(string) public function sefazManutencaoCsc($indOp, $tpAmb, $raizCNPJ, $idCsc, $codigoCsc, $saveXml, $aRetorno)
+```
+Administração do **CSC - Código de Segurança do Contribuinte (Antigo Token da NFC-e)**, permite **Consultar**, **Solicitar **e **Revogar** CSCs. (É preciso verificar se a SEFAZ do seu Estado disponibiliza essa WebService) 
+
+Parâmetros
+
+* (int) $indOp - Operação: 01 – Consulta, 02 – Solicitação, 03 – Revogação 
+* (string) $tpAmb - tipo de ambiente 1-produção ou 2-homologação
+* (string) $raizCNPJ - Raiz do CNPJ do emissor, são os 8 primeiros dígitos do CNPJ. (Deixe vazio para utilizar o CNPJ do Certificado)
+* (string) $idCsc - Identificador do CSC à ser revogado, necessário informar somente quando o $indOp = 3.
+* (string) $codigoCsc - CSC à ser revogado, necessário informar somente quando o $indOp = 3.
+* (boolean) $saveXml - Informe true caso deseje salvar o XML de retorno (lembre-se que essas informações são confidenciais, somente a SEFAZ e sua Empresa podem saber, salve em local seguro!!!).
+* (array) $aRetorno - Array passado como referência e retorna com os dados de retorno da SEFAZ
