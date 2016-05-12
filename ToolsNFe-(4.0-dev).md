@@ -66,14 +66,16 @@ enviaMail
 (bool) public function enviaMail($pathXml, $aMails)
 ```
 Envia email com o arquivo xml anexado.
-Para os endereços contidos no array $aMails ou no caso de uma NFe,
-para os endereços de emails contidos na propria NFe.
-Retorna true se sucesso ou false se houve falha
+Para os endereços contidos no array $aMails ou no caso de uma NFe (Somente modelo 55!),
+para os endereços de emails contidos na própria NFe.
+Retorna true se sucesso ou false se houve falha.
 
 Parâmetros
 
 * (string) $pathXml - Caminho completo ao documento xml a ser enviado
 * (array) $aMails - Matriz com os email de destino
+* (string) $pathXml - Caminho completo ao arquivo template html do corpo do email
+* (boolean) $comPdf - Se true o sistema irá renderizar o DANFE e anexa-lo a mensagem
 
 addB2B
 ----
