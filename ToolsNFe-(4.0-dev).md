@@ -334,7 +334,7 @@ sefazManutencaoCsc
 ```php
 (string) public function sefazManutencaoCsc($indOp, $tpAmb, $raizCNPJ, $idCsc, $codigoCsc, $saveXml, $aRetorno)
 ```
-Administração do **CSC - Código de Segurança do Contribuinte (Antigo Token da NFC-e)**, permite **Consultar**, **Solicitar **e **Revogar** CSCs. (É preciso verificar se a SEFAZ do seu Estado disponibiliza essa WebService) 
+Administração do **CSC - Código de Segurança do Contribuinte (Antigo Token da NFC-e)**, permite **Consultar**, **Solicitar** e **Revogar** CSCs. (É preciso verificar se a SEFAZ do seu Estado disponibiliza essa WebService) 
 
 Parâmetros
 
