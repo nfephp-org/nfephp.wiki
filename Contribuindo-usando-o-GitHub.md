@@ -82,7 +82,9 @@ Esse comando cria uma chave digital para o acesso seguro ao GitHub (por SSH) e s
 ``` sh
 git remote add origin git@github.com:"<seu nome no GitHub>/nfephp.git"
 ```
-Esse comando ira registrar qual é o endereço deo repositório no GitHub. Quando você "forkou" o repositório do mantenedor no GitHub, foi criado um repositório em seu nome, você pode pega-lo diretamente na sua página no GitHub. Quando você for fazer um "commit" de uma alteração, essa alteração será enviada para esse endereço. Como nos outros comandos anteriores não será necessário repeti-lo.
+Esse comando irá registrar o endereço do repositório no GitHub. Quando você "forkou" (clonou) o repositório do mantenedor no GitHub, foi criado um repositório em seu nome, você pode pega-lo diretamente na sua página no GitHub. Quando você for fazer um "commit" de uma alteração, essa alteração será enviada para esse endereço. Como nos outros comandos anteriores não será necessário repeti-lo.
+
+Mais informações sobre repositórios remotos: https://git-scm.com/book/pt-br/v1/Git-Essencial-Trabalhando-com-Remotos
 
 ## Autenticação no GitHub
 
