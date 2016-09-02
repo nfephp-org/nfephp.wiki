@@ -15,13 +15,14 @@ Para poder começar a colaborar usando o Git, alguns cadastros, instalações e 
 Referências:
 
 http://gitref.org
+
 http://git-scm.com
+
 http://tom.preston-werner.com/2009/05/19/the-git-parable
 
 ## Cadastre-se no GitHub
 
-Para criar uma conta no GitHub, acesse http://www.github.com, clique em “princing em signup”, e escolha a opção “free for open source” para criar sua conta gratuitamente. 
-_Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositórios estarão abertos a qualquer interessado._
+Para criar uma conta no GitHub, acesse https://github.com/join. _Nota: lembre-se que as contas gratuitas do GitHub se destinam a projetos OpenSource e por isso os seus repositórios estarão abertos a qualquer interessado._
 
 ## Crie um FORK do projeto
 
