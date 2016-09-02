@@ -15,10 +15,8 @@ Para poder começar a colaborar usando o Git, alguns cadastros, instalações e 
 Referências:
 
 http://gitref.org
-
 http://git-scm.com
-
-https://na1.salesforce.com/help/doc/en/salesforce_git_developer_cheatsheet.pdf  
+http://tom.preston-werner.com/2009/05/19/the-git-parable
 
 ## Cadastre-se no GitHub
 
