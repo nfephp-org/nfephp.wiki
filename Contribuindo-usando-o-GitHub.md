@@ -2,9 +2,9 @@ Para contribuir com código, a forma mais adequada é usar o **GitHub** e o **gi
 
 No GitHub existem várias branchs e tags, as principais são:
 
-**master** - aqui está o código atual, em master devemos apenas corrigir BUGS e incluir apenas funções necessárias ao funcionamento da API e não introduzir novas facilidades
+**master** - aqui está o código atual, em master devemos apenas corrigir BUGS e incluir apenas funções necessárias ao funcionamento da API. Ou seja, não introduzir novas funcionalidades.
 
-**develop** - aqui estão as classes refatoradas e sendo refatoradas é o ambiente de testes, onde o desenvolvimento de novas facilidades e estruturas é feito
+**develop** - aqui estão as classes refatoradas e sendo refatoradas é o ambiente de testes, onde o desenvolvimento de novas funcionalidades e estruturas é feito.
 
 Sempre que uma nova versão sair de **develop** para **master** o que está em master irá passar para uma nova branch ou tag, para referencia de versões anteriores. Essas versões são causadas principalmente por alterações nos padrões da SEFAZ.
 
