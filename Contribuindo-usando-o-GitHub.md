@@ -28,16 +28,16 @@ Para criar uma conta no GitHub, acesse https://github.com/join. _Nota: lembre-se
 
 Uma vez criada sua conta, e estando logado, vá para o repositório do nfephp-org/nfephp e clique no botão "Fork", isso irá criar um "Fork" (cópia) do projeto original para o seu repositório no GitHub (em seu nome).
 
-## Instalando o Git em sua maquina local
+## Instalando o Git no seu computador
 
-Se você é um usuário do Linux (Debian ou Ubuntu), abra um terminal e digite :
+Se você é um usuário do Linux (Debian ou Ubuntu), abra um terminal e digite:
 
 ``` sh
 sudo apt-get install git-core
 
 ```
 
-Se você é um usuário do Windows, ai dá um pouco mais de trabalho :
+Se você é um usuário do Windows, ai dá um pouco mais de trabalho:
 
 Vá ao site oficial do git em http://git-scm.com e baixe o “installer” para windows.
 Inicie a instalação e como de costume vá indicando "Next" até a seção "Select Components" 
@@ -45,16 +45,15 @@ Inicie a instalação e como de costume vá indicando "Next" até a seção "Sel
 IMPORTANTE: selecione **"Git Bash Here"**, continue e na proxima tela selecione **"Use Git Bash Only"** na janela seguinte selecione **"Checkout as-is, commit Unix-style line endings"**, termine a intalação.
 _Parabéns ! você agora tem o Git instalado em sua máquina._   
 
-## Configurando e Clonando o repositório para sua máquina local
+## Configurando e clonando o repositório para sua máquina local
 
 Agora devemos criar uma pasta na máquina local onde será clonado o repositório do GitHub (aquele que você já "forkou") e configurar o Git.
 
 Crie uma pasta no local desejado, se usar o windows clique com o botão direito do mouse sobre o diretório criado e selecione **"Git Bash Here"**, isso vai abrir uma janela de terminal onde iremos fazer as configurações e onde os comandos serão inseridos (lembre-se vamos usar o Git com linha de comando). 
 
 ## Configurações
-***
 
-Na janela do terminal digite :
+Na janela do terminal digite:
 
 ``` sh
 git init
@@ -120,15 +119,15 @@ git pull origin develop
 
 _Nota: Não use esse diretório como base para seus testes faça uma cópia de trabalho e quando estiver satisfeito com as mudanças copie-as para esse diretório, para evitar sujeira e erros._
 
-## Carregando o repositório origem
+## Carregando o repositório origem do projeto
 
-Para manter seu fork atualizado é necessário configurar um branch "upstream" com o repositório origem do seu fork. Para isso faça:
+Para manter seu fork atualizado é necessário configurar um branch "upstream" com o repositório origem do seu fork, ou seja, o repositório original do projeto NFePHP. Para adicionar mais um repositório remoto faça:
 
 ``` sh
 git remote add upstream git@github.com:nfephp-org/nfephp.git
 git fetch upstream
 ```
-Sempre antes de iniciar qualquer modificação atualize seu fork 
+Desta forma, "origin" significa o repositório remoto do seu fork, e "upstream" significa o repositório original do NFePHP (estes nomes são convenções do Git). IMPORTANTE: sempre antes de iniciar qualquer modificação atualize seu fork:
 
 ``` sh
 git checkout master
