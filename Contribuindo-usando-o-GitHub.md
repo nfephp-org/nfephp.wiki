@@ -77,7 +77,7 @@ Este comando previne problemas de falta de memória, vamos lembrar que quem usa 
 ``` sh
 ssh-keygen -t rsa -C "seu email"
 ```
-Esse comando cria uma chave digital para o acesso seguro ao GitHub (por SSH) e será mais útil para os usuários do windows, os usuários do Linux e que usam o SSH já tem sua chave criada no diretório cd ~/.ssh. Somente é necessário usar esse comando uma única vez, para criar a chave.
+Esse comando cria uma chave digital para o acesso seguro ao GitHub (por SSH) e será mais útil para os usuários do Windows, os usuários do Linux e que usam o SSH já tem sua chave criada no diretório cd ~/.ssh. Somente é necessário usar esse comando uma única vez, para criar a chave.
 
 ``` sh
 git remote add origin git@github.com:"<seu nome no GitHub>/nfephp.git"
@@ -88,11 +88,10 @@ Mais informações sobre repositórios remotos: https://git-scm.com/book/pt-br/v
 
 ## Autenticação no GitHub
 
-Agora você tem que se autenticar no GitHub para isso é necessário que você registre a sua chave digital que será usada na comunicação segura entre sua máquina e o serviço no GitHub.
-Para isso temos que acessar a página do GitHub e clicar em "Account Settings", no icone com as ferramentas no lado direto da página (perto do seu login).
-Nessa página com seus dados cadastrais selecione "SSH Keys" e em seguidas em "Add SSH Key", coloque um titulo para sua chave e cole a chave no campo "key".
+Agora você deve se autenticar no GitHub, para isso é necessário que você registre a sua chave digital que será usada na comunicação segura entre sua máquina e o serviço no GitHub. Ou seja, a chave é uma forma segura do GitHub identificar o seu computador, sem a necessidade de uma senha.
+Acesse https://github.com/settings/keys e clique no botão "New SSH key", informe um título para sua chave e cole a chave no campo "key". O título serve para identificar de forma amigável o seu computador.
 
-Para colar a chave você deve tomar alguns cuidados, em windows você pode usar o NOTEPAD para abrir a chave e ai copia-la.
+Para colar a chave você deve tomar alguns cuidados, em Windows você pode usar o NOTEPAD para abrir a chave e ai copia-la.
 ``` sh
 notepad ~/.ssh/id_rsa.pub 
 ```
@@ -100,7 +99,9 @@ Em Linux tem muitas opções mas pode usar
 ``` sh
 gedit ~/.ssh/id_rsa.pub
 ```
-Copie e cole sem mudar ABSOLUTAMENTE nada e clique em "Add Key", será solicitada a digitação da sua senha, digite e envie, pronto sua chave digital já foi enviada e registrada em seu cadastro e agora podemos continuar.
+Copie e cole sem mudar ABSOLUTAMENTE nada e clique em "Add SSH Key", será solicitada a digitação da sua senha do GitHub, digite e envie, pronto sua chave digital já foi enviada e registrada em seu cadastro e agora podemos continuar.
+
+Se você ainda não tem uma chave SSH acesse https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent para mais informações.
 
 ## Clonando o repositório "forkado" para a pasta local
 
