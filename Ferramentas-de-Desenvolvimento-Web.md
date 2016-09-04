@@ -1,7 +1,7 @@
 Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##IDE's (eu uso todos)
-* [PHPStorm](https://www.jetbrains.com/phpstorm/) - O Melhor de todos os IDE PHP, muito poderoso e completo !!!
+* [PhpStorm](https://www.jetbrains.com/phpstorm/) - O Melhor de todos os IDE PHP, muito poderoso e completo !!!
 * [SublimeText](http://www.sublimetext.com/) - Muito bom e útil, mas um pouco complexo para aprender.
 * [NetBeans](https://netbeans.org/) - Excelente ferramenta, eu gosto muito, debug imbatível.
 * [Brackets](http://brackets.io/) - Ótimo editor para html e javascript e vem com webserver integrado.
@@ -25,6 +25,8 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 
 ##PHP
 * [Composer](https://getcomposer.org/)
+* [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)
+* [PHPUnit](https://github.com/sebastianbergmann/phpunit)
 * [Laravel 5](http://laravel.com/)
 * [Laravel 5 Envoy](https://bosnadev.com/2015/01/07/brief-introduction-laravel-envoy/)
 * [Laravel PingPong Sky](http://sky.pingpong-labs.com/docs/2.1/installation)
