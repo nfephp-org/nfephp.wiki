@@ -29,7 +29,7 @@ Caso hajam atualizações o sistema irá perguntar o deve fazer, se atualiza ou 
 
 ## Configuração
 
-Bom já vimos a parte básica, mas para que isso funcione necessitamos do arquivo composer.json. Esse arquivo não é tão simples, mas também não é nenhum monstro. Existem vários tutotiais na internet sobre como monta-lo, segue um exemplo:
+Bom já vimos a parte básica, mas para que isso funcione necessitamos do arquivo composer.json. Esse arquivo não é tão simples, mas também não é nenhum monstro. Existem vários tutoriais na internet sobre como monta-lo, segue um exemplo:
 
 ```json
 {
