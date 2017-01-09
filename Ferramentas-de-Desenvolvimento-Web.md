@@ -8,7 +8,7 @@ Abaixo estão algumas ferramentas muito úteis para desenvolvimento web
 * [Haroopad](http://pad.haroopress.com/) - Ótimo editor MarkDown 
 
 ##Ambiente
-* [Docker](https://www.docker.com/)
+* [Docker](https://www.docker.com/) - A melhor opção atual!
 * [Otto - evolução do Vagrant](https://ottoproject.io/)
 * [Vagrant](https://www.vagrantup.com/)
 * [Git](https://git-scm.com/)
